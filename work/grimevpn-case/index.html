@@ -116,9 +116,13 @@
       <div><dt data-i18n="fact-status">Status</dt><dd data-i18n="fact-status-val">Working &mdash; open to its first users</dd></div>
     </dl>
   </div>
-</section><section class="capture-case-cover wrap"><picture class="capture-art" data-case-art="grime"><source media="(max-width:759px)"><img alt="grimevpn-case website concept presentation" width="1440" height="960"></picture><p class="capture-label" data-i18n="capture-demo">Website + existing onboarding demo · the real bot opens in Telegram. No private accounts or access keys are shown.</p></section>
+</section><section class="capture-case-cover wrap"><picture class="capture-art" data-case-art="grime"><source media="(max-width:759px)"><img alt="GrimeVPN website and actual Telegram bot menu" width="1440" height="960"></picture><p class="capture-label" data-i18n="capture-demo">Website and Telegram bot. The bot screenshot preserves the original Russian interface and hides account details.</p></section>
 
-<section class="capture-section wrap"><div class="capture-heading"><h2 data-i18n="capture-flow">From choosing a plan<br>to choosing a device.</h2><p data-i18n="capture-flow-p">The existing website pricing and onboarding demo. The real subscription opens in Telegram.</p></div><div class="capture-pair"><picture class="capture-art"><img data-grime-screen="pricing" src="showcase/pricing-en.webp" alt="Existing GrimeVPN subscription plans" loading="lazy"></picture><picture class="capture-art capture-mobile"><img data-grime-screen="devices" src="showcase/devices-en.webp" alt="Existing GrimeVPN onboarding demo, choosing a device" loading="lazy"></picture></div></section><!-- ============================================================ stack -- -->
+<section class="capture-section wrap"><div class="capture-heading"><h2 data-i18n="capture-flow">Plans on the website.<br>Controls in Telegram.</h2><p data-i18n="capture-flow-p">The website shows the plans. The Telegram bot handles connection, subscription and device management.</p></div><div class="capture-pair"><picture class="capture-art"><img data-grime-screen="pricing" src="showcase/pricing-en.webp" alt="Existing GrimeVPN subscription plans" loading="lazy"></picture><picture class="capture-art capture-mobile"><img src="showcase/telegram-bot.webp" alt="Original Russian Telegram bot menu, with account details hidden" width="672" height="1000" loading="lazy"></picture></div></section><section class="capture-section wrap">
+  <div class="capture-heading"><h2 data-i18n="capture-brand">GrimeVPN in Telegram</h2><p data-i18n="capture-brand-p">The original campaign artwork used in the bot’s welcome screen.</p></div>
+  <picture class="capture-art"><img src="showcase/telegram-banner.webp" width="1440" height="804" alt="Original Russian GrimeVPN campaign banner" loading="lazy"></picture>
+</section>
+<!-- ============================================================ stack -- -->
 <section class="band band-deep">
   <div class="wrap">
     <div class="band-head split">
@@ -359,7 +363,12 @@ window.I18N_GRIME_RU = {
   "more-link": "Смотреть остальные работы",
 
   "foot-real": "Настоящий продукт, а не концепт",
-  "foot-coded": "Написан вручную"
+  "foot-coded": "Написан вручную",
+  "capture-demo": "Сайт и бот в Telegram. На снимке сохранён оригинальный русский интерфейс, данные подписки скрыты.",
+  "capture-flow": "Тарифы на сайте.<br>Управление в Telegram.",
+  "capture-flow-p": "На сайте можно выбрать тариф. Подключение, подписка и управление устройствами доступны в Telegram.",
+  "capture-brand": "GrimeVPN в Telegram",
+  "capture-brand-p": "Оригинальный баннер с приветственного экрана бота."
 };
 
 (function(){
@@ -405,5 +414,5 @@ window.I18N_GRIME_RU = {
   }, {passive:true});
 })();
 </script>
-<script src="../../assets/projects.js?v=20261211"></script><script src="../../assets/project-visuals.js?v=20261211"></script><script>function grimeScreens(){document.querySelectorAll("[data-grime-screen]").forEach(function(i){i.src="showcase/"+i.dataset.grimeScreen+"-"+MLang.get()+".webp";});}MLang.onChange(grimeScreens);grimeScreens();</script></body>
+<script src="../../assets/projects.js?v=20261211-telegram"></script><script src="../../assets/project-visuals.js?v=20261211"></script><script>function grimeScreens(){document.querySelectorAll("[data-grime-screen]").forEach(function(i){i.src="showcase/"+i.dataset.grimeScreen+"-"+MLang.get()+".webp";});}MLang.onChange(grimeScreens);grimeScreens();</script></body>
 </html>
