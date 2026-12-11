@@ -64,7 +64,7 @@
 </style>
 <script src="../../assets/locale-boot.js"></script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-</head>
+<link rel="stylesheet" href="../../assets/project-visuals.css?v=20261211"></head>
 
 <body>
 <div class="atmos" aria-hidden="true"></div>
@@ -116,9 +116,9 @@
       <div><dt data-i18n="fact-status">Status</dt><dd data-i18n="fact-status-val">Working &mdash; open to its first users</dd></div>
     </dl>
   </div>
-</section>
+</section><section class="capture-case-cover wrap"><picture class="capture-art" data-case-art="grime"><source media="(max-width:759px)"><img alt="grimevpn-case website concept presentation" width="1440" height="960"></picture><p class="capture-label" data-i18n="capture-demo">Website + existing onboarding demo · the real bot opens in Telegram. No private accounts or access keys are shown.</p></section>
 
-<!-- ============================================================ stack -- -->
+<section class="capture-section wrap"><div class="capture-heading"><h2 data-i18n="capture-flow">From choosing a plan<br>to choosing a device.</h2><p data-i18n="capture-flow-p">The existing website pricing and onboarding demo. The real subscription opens in Telegram.</p></div><div class="capture-pair"><picture class="capture-art"><img data-grime-screen="pricing" src="showcase/pricing-en.webp" alt="Existing GrimeVPN subscription plans" loading="lazy"></picture><picture class="capture-art capture-mobile"><img data-grime-screen="devices" src="showcase/devices-en.webp" alt="Existing GrimeVPN onboarding demo, choosing a device" loading="lazy"></picture></div></section><!-- ============================================================ stack -- -->
 <section class="band band-deep">
   <div class="wrap">
     <div class="band-head split">
@@ -405,5 +405,5 @@ window.I18N_GRIME_RU = {
   }, {passive:true});
 })();
 </script>
-</body>
+<script src="../../assets/projects.js?v=20261211"></script><script src="../../assets/project-visuals.js?v=20261211"></script><script>function grimeScreens(){document.querySelectorAll("[data-grime-screen]").forEach(function(i){i.src="showcase/"+i.dataset.grimeScreen+"-"+MLang.get()+".webp";});}MLang.onChange(grimeScreens);grimeScreens();</script></body>
 </html>

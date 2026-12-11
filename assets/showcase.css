@@ -104,9 +104,19 @@
 .hm-cover-art,.hm-cover-art img{display:block;width:100%;height:auto;aspect-ratio:1280/820;object-fit:contain}.s-02 .sel-media{opacity:1;clip-path:none;transform:none;transition:none}
 @media(hover:hover){.feature-arrow:hover,.feature-pause:not(:disabled):hover{background:rgba(239,235,227,.09);border-color:var(--feature-accent)}}
 @media(max-width:1100px){.featured-bottom{flex-wrap:wrap}.feature-status{max-width:none;width:100%;flex:auto}.feature-controls{margin-left:auto}}
-@media(max-width:759px){.featured-bottom{align-items:start;gap:12px}.feature-status{max-width:none;width:100%;font-size:8px}.feature-controls{width:100%;justify-content:flex-end;gap:8px}.feature-progress{margin-right:auto;margin-left:4px}.feature-progress i{width:22px}.feature-count{display:none}.feature-pause{display:inline-flex;min-width:90px}.hm-cover-art,.hm-cover-art img{aspect-ratio:430/650}}
+@media(max-width:759px){.featured-bottom{align-items:start;gap:12px}.feature-status{max-width:none;width:100%;font-size:8px}.feature-controls{width:100%;justify-content:flex-end;gap:8px}.feature-progress{margin-right:auto;margin-left:4px}.feature-progress i{width:22px}.feature-count{display:none}.feature-pause{display:inline-flex;min-width:90px}.hm-cover-art,.hm-cover-art img{aspect-ratio:430/740}}
 @media(prefers-reduced-motion:reduce){.feature-arrow,.feature-pause{transition:none}}
 
 /* Keep global .mono metrics from changing the control row by project/locale. */
 .featured .feature-status{font-size:9px;line-height:1.6;min-height:3.2em}.featured .feature-pause{font-size:10px;line-height:1.4}.featured .feature-count{font-size:10px;line-height:1.4}
 @media(max-width:759px){.featured .feature-status{font-size:8px;min-height:3.2em}}
+
+/* Current production captures: no restyling of the client interfaces. */
+.feature-visual picture,.feature-visual img,.project-art,.project-art img{aspect-ratio:3/2}
+.product-cover-art,.product-cover-art img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain}.s-03 .sel-media{opacity:1;clip-path:none;transform:none}
+@media(max-width:759px){
+ .feature-visual picture,.project-art{aspect-ratio:430/740;overflow:hidden;position:relative}
+ .feature-visual img,.project-art img{aspect-ratio:auto;object-fit:initial;height:auto;width:100%;transform:translateY(var(--capture-y,0px));will-change:transform}
+ .product-cover-art,.product-cover-art img{aspect-ratio:430/860}
+}
+@media(prefers-reduced-motion:reduce){.capture-pan img{transform:none!important;will-change:auto}}

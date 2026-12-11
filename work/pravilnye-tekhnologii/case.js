@@ -1,5 +1,5 @@
 /* This case extends the portfolio's existing language engine. */
-MLang.init({
+MLang.init({"capture-product":"Товар в деталях.","capture-product-p":"Настоящие фотографии товара, варианты и интерфейс покупки.","capture-original":"Актуальный сайт · оригинальный русский интерфейс","capture-photo":"Финиш в центре внимания.","capture-photo-p":"Автомобильная фотография в актуальном магазине.","capture-catalog":"От знакомства к каталогу.","capture-catalog-p":"Настоящий поиск, фильтры и карточки товаров.","capture-brands":"Специалисты вместе.","capture-brands-p":"Бренды и профессиональный ассортимент живого магазина.",
   "nav-allwork": "Все работы",
   "nav-contacts": "Контакты",
   "nav-cta-open-full": "Открыть живой сайт",

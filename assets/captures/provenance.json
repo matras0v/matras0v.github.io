@@ -1,0 +1,33 @@
+{
+  "captured": "2026-12-11",
+  "sources": {
+    "snowzan": "https://snowzan.com",
+    "shinemate": "https://shinemate-russia.ru",
+    "pt": "https://правильные-технологии.рф"
+  },
+  "method": "Read-only Chromium, original interfaces; consent and floating controls hidden only for capture. WebP optimized locally.",
+  "files": {
+    "assets/captures/pt-section-2.webp": "6e72a2b5712595e353650be275f3e69d16103f28bc87823e93931dd20b11fd5e",
+    "assets/captures/pt-catalog-mobile.webp": "edb89f47e008a40c22cfac6ef151e32fe825480c820e504056c82866e1f0fdcf",
+    "assets/captures/shinemate-scroll-mobile.webp": "9d1afa2e39e203ffb5a3b4f16d254d2a3ce441ee08614547fd7d0926a4dd9af6",
+    "assets/captures/snowzan-maintenance-mobile.webp": "da518c10abb37026a120d39303bd72f8343a06fa18d28de3c220bb0a9fe2e9dd",
+    "assets/captures/snowzan-section-1.webp": "580cc3146d08c49d1fe7b056a402cbe3d12d15f9b678b4b3a1f1a7ba35232ca3",
+    "assets/captures/shinemate-product-mobile.webp": "60bb9a2409e3d8a9ec9836749a6954e2192e86689a369a6541fffc8fbd734906",
+    "assets/captures/pt-section-3.webp": "d18d0130711eaa9249b683fe4088d3d1d351c59c01e9ce578351fa4f11ce33a4",
+    "assets/captures/shinemate-section-3.webp": "cd63d708b4bb9eb3d106faddb38582fb19209eab0b82f5c8f4954bb566760375",
+    "assets/captures/pt-product.webp": "89e8dea9600f738ab6dba82a8e6599d83d33cdf4a5ee624023362e8deee3dbfa",
+    "assets/captures/pt-catalog.webp": "ffb83c6de6572d387340115ad73c5b2cf4d7985d5a6cec6110adaa42eda3748d",
+    "assets/captures/pt-scroll-mobile.webp": "d16e18b56ef7f6a591602c438d3a9af4d6ab4ad32f9a01084d928df50847803b",
+    "assets/captures/snowzan-scroll-mobile.webp": "ddfeb3fcebf7d92de7537c793cd4ce74b4d84976f5b8b0211ed693913f9678e1",
+    "assets/captures/shinemate-product.webp": "26373691293cdb74955fc322467ad743cb17ac0a87ae2d8c18a20c5d26d8dedc",
+    "assets/captures/snowzan-home-desktop.webp": "61b23fff3c63059303f8ae9ed6ac1230fb17fdb87619195897edb82e8d9d35bf",
+    "assets/captures/shinemate-categories-mobile.webp": "49bec138024ade123f393f565d34cfbfc4f68301e7dc65b5ca16e176a80b6dca",
+    "assets/captures/shinemate-home-desktop.webp": "0e0fd40eac89474da9bbc393d4bc06178b9213c887602e461b14e57db8957947",
+    "assets/captures/snowzan-section-2.webp": "50dc47c26669acef78b2e16102b6f0e2f13721fcf529822b27cf28b6897293fd",
+    "assets/captures/snowzan-section-3.webp": "a6bfae9bbf126b6fd361d86cb32d684fd7a33dd180133f40da225b505dfa960a",
+    "assets/captures/snowzan-estimate-mobile.webp": "c6f345e19618d7814a379ffa3a3806ee135a3a2e9c3d30ab29409500bae35bd5",
+    "assets/captures/shinemate-section-1.webp": "805679d41b91897ce9c9f11f585623c5088e5483f1c8271e9153ddd2960f93a2",
+    "assets/captures/pt-product-mobile.webp": "b3c73b19e47b16d1b0506f3cb0bbda7bb61e7c1e306f4bf5b53a8a3d58e61810",
+    "assets/captures/pt-home-desktop.webp": "7ed9b37703469ca286cd23d0d94ed7aeeb2a4ccf6c984ca2481170c592452bb4"
+  }
+}

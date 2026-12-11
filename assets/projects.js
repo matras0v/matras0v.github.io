@@ -42,18 +42,31 @@ window.MATRASOV_PROJECTS = [
     "name": "Pravilnye Tekhnologii",
     "route": "pravilnye-tekhnologii",
     "url": "https://правильные-технологии.рф",
-    "color": "#bf455b",
+    "color": "#c5a36b",
     "en": {
       "market": "Russia",
       "type": "Multi-brand automotive detailing store",
       "summary": "Car-care chemicals, polishing equipment and accessories brought together in one clearer catalog.",
-      "production": "Curated presentation · Russian live store"
+      "production": "Current live website · Russian"
     },
     "ru": {
       "market": "Россия",
       "type": "Мультибрендовый магазин детейлинга",
       "summary": "Профессиональная автохимия, полировальное оборудование и аксессуары в одном удобном каталоге.",
-      "production": "Презентация портфолио · живой магазин на русском"
+      "production": "Актуальный живой сайт · русский"
     }
   }
 ];
+
+// One source for featured, selected work and case covers. Original client copy is preserved.
+(function(){
+ var root=new URL('./',document.currentScript.src);
+ window.MATRASOV_ART={
+  snowzan:{desktop:'captures/snowzan-home-desktop.webp',mobile:'captures/snowzan-scroll-mobile.webp'},
+  shinemate:{desktop:'captures/shinemate-home-desktop.webp',mobile:'captures/shinemate-scroll-mobile.webp'},
+  pt:{desktop:'captures/pt-home-desktop.webp',mobile:'captures/pt-scroll-mobile.webp'},
+  hm:{desktop:'../work/hm-polishing/cover/hm-{lang}-desktop-v3.webp',mobile:'../work/hm-polishing/cover/hm-{lang}-mobile-v3.webp'},
+  grime:{desktop:'../work/grimevpn-case/showcase/grime-{lang}-desktop.webp',mobile:'../work/grimevpn-case/showcase/grime-{lang}-mobile.webp'}
+ };
+ window.MATRASOV_MEDIA=function(pic,id,lang){var a=MATRASOV_ART[id];if(!a)return;pic.querySelector('source').srcset=new URL(a.mobile.replace('{lang}',lang),root).href;pic.querySelector('img').src=new URL(a.desktop.replace('{lang}',lang),root).href;};
+})();

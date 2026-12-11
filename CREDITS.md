@@ -29,3 +29,8 @@ commercial use, no attribution required). Individual photo credits are listed
 below as they are added.
 
 <!-- photo credits appended per site during build -->
+
+## Showcase refresh · 2026-12-11
+- `assets/captures/`: read-only Chromium captures of the current Snowzan, ShineMate Russia and Pravilnye Tekhnologii production websites. The original interface languages are preserved and identified in the portfolio.
+- `work/hm-polishing/cover/detailing-editorial-v3.webp`: generated with the built-in image-generation tool for the self-initiated concept. Prompt: photorealistic professional dual-action polishing on graphite automotive paint, black nitrile gloves, restrained champagne studio reflections, no logos or text. This is concept imagery, not a photograph of a client's premises or work. Original concept canvas is unchanged.
+- `work/grimevpn-case/showcase/`: captures of the existing portfolio-owned website and its pre-existing scripted onboarding demonstration. The phone frame is presentation styling; these are explicitly labeled demo screens, not authenticated Telegram account screenshots. No live credentials or customer information are present.

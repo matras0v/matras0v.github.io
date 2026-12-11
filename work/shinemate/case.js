@@ -1,5 +1,5 @@
 /* ShineMate case only; existing MLang and preview remain unchanged. */
-MLang.init({
+MLang.init({"capture-original":"Актуальный сайт · оригинальный русский интерфейс","capture-categories":"Один ассортимент. Все этапы.","capture-categories-p":"Актуальные категории оборудования с оригинальными фотографиями.","capture-product":"Инструмент в деталях.","capture-product-p":"Настоящая карточка EB251-5: характеристики и интерфейс покупки.","capture-tech":"Технологии на виду.","capture-tech-p":"Актуальная подача бренда и технологий.",
   "kicker": "КЕЙС 02 · РЕАЛЬНЫЙ КЛИЕНТ · РОССИЯ",
   "intro": "Профессиональное оборудование для полировки. Сайт официального дистрибьютора в России с акцентом на продукцию.",
   "scope": "Дизайн · Фронтенд · Продуктовый UX · Каталог",
@@ -47,40 +47,3 @@ MLang.init({
   "more-link": "Смотреть остальные работы",
   "foot-note": "ShineMate Russia · живой сайт"
 });
-(function(){
-  /* The preview is a still: size it to the frame the same way the other case
-     pages size theirs, and never pan it. */
-  var liveFrame = document.getElementById('liveFrame');
-  var liveSite  = document.getElementById('liveSite');
-  var desktop   = matchMedia('(min-width: 760px)');
-  function fitLive(){
-    var win = liveFrame.querySelector('.live-window');
-    var sw  = desktop.matches ? 1400 : 430;
-    var sh  = desktop.matches ? 820 : 740;
-    liveSite.style.setProperty('--srcw', sw + 'px');
-    liveSite.style.setProperty('--srch', sh + 'px');
-    liveSite.style.transform = 'scale(' + (win.clientWidth / sw) + ')';
-  }
-  new IntersectionObserver(function(en, o){
-    if(!en[0].isIntersecting) return;
-    liveSite.src = liveSite.dataset.src+'?lang='+MLang.get();
-    o.disconnect();
-  }, {rootMargin:'400px'}).observe(liveFrame);
-  fitLive();
-  liveSite.addEventListener('load', function(){
-    // This ordering applies only inside this case's local, same-origin preview.
-    // The preview source and homepage artboards are intentionally unchanged.
-    var doc=liveSite.contentDocument;
-    if(doc&&!doc.getElementById('sm-case-portrait')){
-      var style=doc.createElement('style');style.id='sm-case-portrait';
-      style.textContent='@media(max-width:759px){.hero>img{order:-1}.hero{gap:14px}.hero>img{height:245px}}';
-      doc.head.appendChild(style);
-    }
-    fitLive();
-  });
-  var t;
-  addEventListener('resize', function(){ clearTimeout(t); t = setTimeout(fitLive, 140); }, {passive:true});
-})();
-
-function smArt(){document.querySelectorAll("[data-sm-art]").forEach(function(i){i.src="media/case-product-"+MLang.get()+"-"+i.dataset.smArt+".webp";});}
-MLang.onChange(smArt);smArt();

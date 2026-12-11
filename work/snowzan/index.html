@@ -140,7 +140,7 @@
   /* stacked, the two states are two plates inside one mount rather than one
      window — so the mount's own padding becomes the margin around them and
      the captions stop running into the frame edge */
-  /* :not(.live-window) — this used to also match the "Running, right here"
+  /* :not(.live-window) — this used to also match the "The current website"
      live embed further down the page, which shares the eframe-win class but
      must stay a clipped window at every width, not become an unbounded
      mount the way the before/after comparison plates do. */
@@ -197,7 +197,7 @@
 </style>
 <script src="../../assets/locale-boot.js"></script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-</head>
+<link rel="stylesheet" href="../../assets/project-visuals.css?v=20261211"></head>
 
 <body>
 <div class="atmos" aria-hidden="true"></div>
@@ -231,7 +231,7 @@
   <div class="wrap head-grid">
     <div>
       <p class="kicker mono"><span class="dot" aria-hidden="true"></span> <span data-i18n="head-kicker">Case 01 &middot; Live client &middot; Phoenix, Arizona</span></p>
-      <h1 data-i18n="head-h1">Fifteen five-star<br>reviews, and a<br>website nobody<br>could get a<br>price out of.</h1>
+      <h1 data-i18n="head-h1">Showroom finish.<br>From the first<br>impression.</h1>
       <p class="lede" data-i18n="head-lede">
         Snowzan is a mobile detailing brand working driveways across Phoenix.
         The work was already excellent. The website was a Google Sites page that ended every
@@ -252,7 +252,7 @@
   </div>
 </section>
 
-<!-- ======================================================== comparison -- -->
+<section class="capture-opening wrap"><picture class="capture-art "><source media="(max-width:759px)" srcset="../../assets/captures/snowzan-scroll-mobile.webp"><img src="../../assets/captures/snowzan-home-desktop.webp" alt="Current Snowzan homepage: Mercedes, headline, estimate and trust indicators" loading="lazy"></picture><p class="capture-label" data-i18n="capture-original">Current production website · original English interface</p></section><!-- ======================================================== comparison -- -->
 <section class="band band-deep" id="before-after">
   <div class="wrap">
     <div class="band-head split">
@@ -261,8 +261,8 @@
         <h2 data-i18n="ba-h2">Before and after</h2>
       </div>
       <p data-i18n="ba-p">The left side is the site the business actually had: a Google Sites page whose only
-         answer to &ldquo;how much?&rdquo; was a phone call. The right side is not a screenshot —
-         it is the live site, running inside this page. Drag the handle across.</p>
+         answer to &ldquo;how much?&rdquo; was a phone call. The right side shows the current design —
+         it is a current capture of the production site. Drag the handle across.</p>
     </div>
 
     <div class="rv-depth">
@@ -278,7 +278,7 @@
       <div class="eframe" id="cmp">
         <div class="eframe-bar" aria-hidden="true">
           <i class="live"></i>
-          <span class="plate" data-i18n="plate-running">snowzan.com &middot; running live</span>
+          <span class="plate" data-i18n="plate-running">snowzan.com &middot; current capture</span>
         </div>
         <div class="eframe-win">
           <div class="stage" id="stage">
@@ -311,7 +311,7 @@
             </figure>
             <figure>
               <div class="shot tall">
-                <iframe id="afterM" title="The Snowzan website as built, phone layout" data-src="site/index.html" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe>
+                <iframe id="afterM" title="The Snowzan website as built, phone layout" data-src="preview/index.html" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe>
               </div>
               <figcaption><i aria-hidden="true"></i><span data-i18n="tag-after">After</span><span data-i18n="figcap-after-sub">Live &middot; phone layout</span></figcaption>
             </figure>
@@ -391,10 +391,9 @@
     <div class="band-head split">
       <div>
         <span class="eyebrow" data-i18n="live-eyebrow">The finished site</span>
-        <h2 data-i18n="live-h2">Running, right here</h2>
+        <h2 data-i18n="live-h2">The current website</h2>
       </div>
-      <p data-i18n="live-p">The whole thing is below, live rather than photographed. Open it properly to try the
-         estimator — that is the part the business is actually paid by.</p>
+      <p data-i18n="live-p">Captured from the current production website. Open the live site to try the estimate and booking flow.</p>
     </div>
 
     <a class="eframe rv-depth" id="liveFrame" href="https://snowzan.com/" target="_blank" rel="noopener"
@@ -405,7 +404,7 @@
         <span class="go" data-i18n="live-go">Open <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
       </div>
       <div class="eframe-win live-window">
-        <iframe id="liveSite" title="The Snowzan website, running" data-src="site/index.html" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe>
+        <iframe id="liveSite" title="Current Snowzan homepage capture" data-src="preview/index.html" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe>
       </div>
     </a>
 
@@ -449,7 +448,7 @@
   </div>
 </section>
 
-<section class="next" id="contact">
+<section class="capture-section wrap"><div class="capture-heading"><h2 data-i18n="capture-estimate">An estimate before the message.</h2><p data-i18n="capture-estimate-p">The current instant estimate interface and service choices.</p></div><picture class="capture-art "><source media="(max-width:759px)" srcset="../../assets/captures/snowzan-estimate-mobile.webp"><img src="../../assets/captures/snowzan-section-1.webp" alt="The current instant estimate interface and service choices." loading="lazy"></picture></section><section class="capture-section wrap"><div class="capture-heading"><h2 data-i18n="capture-plans">Designed for the next visit.</h2><p data-i18n="capture-plans-p">Current maintenance plans, with clear next steps.</p></div><picture class="capture-art "><source media="(max-width:759px)" srcset="../../assets/captures/snowzan-maintenance-mobile.webp"><img src="../../assets/captures/snowzan-section-2.webp" alt="Current maintenance plans, with clear next steps." loading="lazy"></picture></section><section class="capture-section wrap"><div class="capture-heading"><h2 data-i18n="capture-work">Real cars. Real driveways.</h2><p data-i18n="capture-work-p">Recent work photography from the live project.</p></div><picture class="capture-art "><img src="../../assets/captures/snowzan-section-3.webp" alt="Recent work photography from the live project." loading="lazy"></picture></section><section class="next" id="contact">
   <div class="wrap next-grid">
     <div>
       <h2 data-i18n="next-h2">Same thing,<br>for your business.</h2>
@@ -489,14 +488,14 @@
 <script src="../../assets/i18n.js"></script>
 <script src="../../assets/case.js" defer></script>
 <script>
-window.I18N_SNOWZAN_RU = {
+window.I18N_SNOWZAN_RU = {"capture-original":"Актуальный сайт · оригинальный английский интерфейс","capture-estimate":"Стоимость до первого сообщения.","capture-estimate-p":"Актуальный калькулятор и выбор услуг.","capture-plans":"С заботой о следующем визите.","capture-plans-p":"Действующие планы обслуживания и понятный следующий шаг.","capture-work":"Реальные машины и работы.","capture-work-p":"Свежие фотографии из живого проекта.",
   "original-language": "Оригинальная презентация сайта · английский. Живой сайт работает на английском.",
   "nav-contacts": "Контакты",
   "nav-cta-open-full": "Открыть живой сайт",
   "nav-cta-open-short": "Открыть сайт",
 
   "head-kicker": "Кейс 01 &middot; Реальный клиент &middot; Финикс, Аризона",
-  "head-h1": "Пятнадцать отзывов<br>на пять звёзд — и сайт,<br>с которого никто<br>не мог получить<br>цену.",
+  "head-h1": "Безупречный вид.<br>С первого<br>впечатления.",
   "head-lede": "Snowzan — растущий бренд мобильного детейлинга, работающий по подъездным дорожкам Финикса. Работа уже была отличной. Сайтом была страница на Google Sites, которая на любой вопрос отвечала одинаково: <strong>звоните за ценой.</strong>",
   "cta-open-live": "Открыть живой сайт",
   "cta-before-after": "Смотреть до и после",
@@ -510,11 +509,11 @@ window.I18N_SNOWZAN_RU = {
 
   "ba-eyebrow": "Доказательство",
   "ba-h2": "До и после",
-  "ba-p": "Слева — сайт, который бизнес имел на самом деле: страница на Google Sites, чей единственный ответ на &laquo;сколько это стоит?&raquo; был телефонный звонок. Справа — не скриншот, а живой сайт, работающий прямо внутри этой страницы. Потяните за ручку.",
+  "ba-p": "Слева — сайт, который бизнес имел на самом деле: страница на Google Sites, чей единственный ответ на &laquo;сколько это стоит?&raquo; был телефонный звонок. Справа — актуальный снимок рабочего сайта. Потяните за ручку.",
   "legend-before": "До &middot; Google Sites",
   "legend-after": "После &middot; живой сайт",
   "legend-hint": "Перетащите или используйте стрелки",
-  "plate-running": "snowzan.com &middot; работает вживую",
+  "plate-running": "snowzan.com &middot; актуальный снимок",
   "tag-before": "До",
   "tag-after": "После",
   "figcap-before-sub": "Google Sites",
@@ -542,8 +541,8 @@ window.I18N_SNOWZAN_RU = {
   "dec04-p2": "Он получил две простые инструкции на понятном языке: одну — как менять текст, цены и фото, вторую — как привязать домен, шаг за шагом, на его же аккаунтах, с его же паролями. Мне не понадобилась ни та, ни другая.",
 
   "live-eyebrow": "Готовый сайт",
-  "live-h2": "Работает прямо здесь",
-  "live-p": "Всё это ниже — вживую, а не на фото. Откройте по-настоящему, чтобы попробовать калькулятор — именно за него бизнесу и платят.",
+  "live-h2": "Актуальный сайт",
+  "live-p": "Снимок актуального сайта. Откройте живой проект, чтобы попробовать расчёт и запись.",
   "live-go": "Открыть",
   "cta-try-estimator": "Попробовать калькулятор цены",
 
@@ -589,7 +588,7 @@ MLang.init(window.I18N_SNOWZAN_RU);
   /* Only one of the two versions ever fetches the site. */
   function pickVersion(){
     if(desktop.matches){
-      if(!after.src) after.src = 'site/index.html';
+      if(!after.src) after.src = 'preview/index.html';
     }else{
       if(!afterM.src){
         afterM.src = afterM.dataset.src;
@@ -602,7 +601,7 @@ MLang.init(window.I18N_SNOWZAN_RU);
      ~2000px down inside the fixed-height iframe render — a plain top-of-
      frame crop would show nothing but the hero photo. AFTER_START moves
      the "after" thumbnail down to where the actual page content is. */
-  var AFTER_START = 1900;
+  var AFTER_START = 0;
   function fitMobile(){
     var shot = afterM.parentElement;
     var sw = 430;
@@ -672,7 +671,7 @@ MLang.init(window.I18N_SNOWZAN_RU);
   function fitLive(){
     var win = liveFrame.querySelector('.live-window');
     var sw  = desktop.matches ? 1400 : 430;
-    var sh  = desktop.matches ? 900 : 760;
+    var sh  = desktop.matches ? 934 : 860;
     var startY = 0;
     liveSite.style.setProperty('--srcw', sw + 'px');
     liveSite.style.setProperty('--srch', sh + 'px');
@@ -698,5 +697,5 @@ MLang.init(window.I18N_SNOWZAN_RU);
   }, {passive:true});
 })();
 </script>
-</body>
+<script src="../../assets/projects.js?v=20261211"></script><script src="../../assets/project-visuals.js?v=20261211"></script></body>
 </html>
