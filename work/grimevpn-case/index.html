@@ -61,6 +61,29 @@
   font-family:var(--f-mono);font-size:13px;
   color:color-mix(in srgb, var(--lit) 60%, var(--ink));
 }
+
+.grime-device-pair .capture-art {
+  position: relative;
+  padding: 6px;
+  border-color: #554365;
+  background: linear-gradient(155deg, #30243c, #130e1c 75%);
+  box-shadow: inset 0 0 0 1px #e6cdff13;
+}
+.grime-device-pair img { border-radius: 6px; }
+.grime-device-pair .grime-telegram {
+  max-width: 350px;
+  isolation: isolate;
+}
+.grime-telegram::after {
+  content: "";
+  position: absolute;
+  inset: 38% 6px 6px;
+  border-radius: 0 0 6px 6px;
+  background: #59406e;
+  mix-blend-mode: color;
+  opacity: .68;
+  pointer-events: none;
+}
 </style>
 <script src="../../assets/locale-boot.js"></script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
@@ -118,7 +141,7 @@
   </div>
 </section><section class="capture-case-cover wrap"><picture class="capture-art" data-case-art="grime"><source media="(max-width:759px)"><img alt="GrimeVPN website and actual Telegram bot menu" width="1440" height="960"></picture><p class="capture-label" data-i18n="capture-demo">Website and Telegram bot. The bot screenshot preserves the original Russian interface and hides account details.</p></section>
 
-<section class="capture-section wrap"><div class="capture-heading"><h2 data-i18n="capture-flow">Plans on the website.<br>Controls in Telegram.</h2><p data-i18n="capture-flow-p">The website shows the plans. The Telegram bot handles connection, subscription and device management.</p></div><div class="capture-pair"><picture class="capture-art"><img data-grime-screen="pricing" src="showcase/pricing-en.webp" alt="Existing GrimeVPN subscription plans" loading="lazy"></picture><picture class="capture-art capture-mobile"><img src="showcase/telegram-bot.webp" alt="Original Russian Telegram bot menu, with account details hidden" width="672" height="1000" loading="lazy"></picture></div></section><section class="capture-section wrap">
+<section class="capture-section wrap"><div class="capture-heading"><h2 data-i18n="capture-flow">Plans on the website.<br>Controls in Telegram.</h2><p data-i18n="capture-flow-p">The website shows the plans. The Telegram bot handles connection, subscription and device management.</p></div><div class="capture-pair grime-device-pair"><picture class="capture-art grime-browser"><img data-grime-screen="pricing" src="showcase/pricing-en.webp" alt="Existing GrimeVPN subscription plans" loading="lazy"></picture><picture class="capture-art capture-mobile grime-telegram"><img src="showcase/telegram-bot.webp" alt="Original Russian Telegram bot menu, with account details hidden" width="672" height="1000" loading="lazy"></picture></div></section><section class="capture-section wrap">
   <div class="capture-heading"><h2 data-i18n="capture-brand">GrimeVPN in Telegram</h2><p data-i18n="capture-brand-p">The original campaign artwork used in the bot’s welcome screen.</p></div>
   <picture class="capture-art"><img src="showcase/telegram-banner.webp" width="1440" height="804" alt="Original Russian GrimeVPN campaign banner" loading="lazy"></picture>
 </section>
@@ -414,5 +437,5 @@ window.I18N_GRIME_RU = {
   }, {passive:true});
 })();
 </script>
-<script src="../../assets/projects.js?v=20261211-telegram"></script><script src="../../assets/project-visuals.js?v=20261211"></script><script>function grimeScreens(){document.querySelectorAll("[data-grime-screen]").forEach(function(i){i.src="showcase/"+i.dataset.grimeScreen+"-"+MLang.get()+".webp";});}MLang.onChange(grimeScreens);grimeScreens();</script></body>
+<script src="../../assets/projects.js?v=20261211-grime-violet"></script><script src="../../assets/project-visuals.js?v=20261211"></script><script>function grimeScreens(){document.querySelectorAll("[data-grime-screen]").forEach(function(i){i.src="showcase/"+i.dataset.grimeScreen+"-"+MLang.get()+".webp";});}MLang.onChange(grimeScreens);grimeScreens();</script></body>
 </html>
