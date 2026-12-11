@@ -271,7 +271,7 @@ button{font:inherit;color:inherit;background:none;border:0;}
 /* -- mobile section menu --------------------------------------------------
    Below 820px .nav-links has nowhere left to live in the header row. A
    quiet dropdown anchored under the nav — not a full-screen takeover —
-   since there are only three links to reveal; the language switch and the
+   with the section links on their own row; the language switch and the
    contact button stay put either way, they don't need the menu at all. */
 .burg{
   display:none;position:relative;width:40px;height:40px;flex:none;
@@ -1764,6 +1764,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
     <a class="brand" href="#top" aria-label="MATRAS0V — Home">MATRAS0V</a>
     <nav class="nav-links mono" aria-label="Sections">
       <a href="#work" data-i18n="nav-work">Work</a>
+      <a href="#marketing" data-i18n="nav-marketing">Marketing</a>
       <a href="#how" data-i18n="nav-how">How it works</a>
       <a href="#about" data-i18n="nav-about">About</a>
     </nav>
@@ -2183,7 +2184,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
 <script>
 window.I18N_HOME_RU = {
   "pm-jump": "Интернет-маркетинг",
-  "pm-title": "Интернет-маркетинг",
+  "pm-title": "Яндекс Директ и интернет-маркетинг",
   "pm-lede": "Работаю с российскими и зарубежными проектами: от сайта и аналитики до подготовки поисковой рекламы. Ниже — две демонстрационные стратегии Яндекс Директа для действующих российских сайтов.",
   "pm-service0": "Разработка сайтов",
   "pm-service1": "Интернет-маркетинг",
@@ -2198,6 +2199,7 @@ window.I18N_HOME_RU = {
   "pm-caseSM": "Читать стратегию",
 
   "nav-work": "Работы",
+  "nav-marketing": "Продвижение",
   "nav-how": "Как это работает",
   "nav-about": "Обо мне",
   "nav-cta-full": "Начать проект &middot; Контакты",
@@ -2351,7 +2353,7 @@ MLang.init(window.I18N_HOME_RU);
 
   /* -- mobile section menu ------------------------------------------------
      Below 820px .nav-links has nowhere to live in the header row, so this
-     button reveals it as a dropdown instead — same three links, no second
+     button reveals it as a dropdown instead — same links, no second
      copy of the markup or the i18n keys. */
   /* The wordmark is the way home. On this page that means the absolute top —
      an #top anchor lands 92px down because of scroll-padding-top, which is
