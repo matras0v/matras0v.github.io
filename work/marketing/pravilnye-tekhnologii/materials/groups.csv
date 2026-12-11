@@ -1,0 +1,13 @@
+﻿Кампания;Группа;Место показа;Регион (к согласованию);Посадочная;Цель
+PT_search_brand;Koch Chemie;Поиск;Ростов-на-Дону / согласованные регионы доставки;https://правильные-технологии.рф/#/brand/Koch%20Chemie;order_request_success
+PT_search_brand;Koch F6.01;Поиск;Ростов-на-Дону / согласованные регионы доставки;https://правильные-технологии.рф/shop/product/1/;order_request_success
+PT_search_category;Мойка и экстерьер;Поиск;Ростов-на-Дону / согласованные регионы доставки;https://правильные-технологии.рф/#/catalog/wash;order_request_success
+PT_search_category;Интерьер;Поиск;Ростов-на-Дону / согласованные регионы доставки;https://правильные-технологии.рф/#/catalog/interior;order_request_success
+PT_search_category;Полировка;Поиск;Ростов-на-Дону / согласованные регионы доставки;https://правильные-технологии.рф/#/catalog/polish;order_request_success
+PT_search_category;Оборудование;Поиск;Ростов-на-Дону / согласованные регионы доставки;https://правильные-технологии.рф/#/catalog/equipment;order_request_success
+PT_search_category;Диски и стёкла;Поиск;Ростов-на-Дону / согласованные регионы доставки;https://правильные-технологии.рф/#/catalog/wheels;order_request_success
+PT_search_local;Детейлинг-товары · Ростов;Поиск;Ростов-на-Дону;https://правильные-технологии.рф/#/contacts;order_request_success
+PT_search_b2b;Опт и комплектация;Поиск;Подтверждённые регионы B2B, раздельно от розницы;https://правильные-технологии.рф/#/professionals;trade_lead_success
+PT_products;Доступные варианты по категориям;Товарная галерея;Ростов-на-Дону / согласованные регионы доставки;https://правильные-технологии.рф/#/catalog;order_request_success
+PT_retarget;Просмотр товара;РСЯ;Ростов-на-Дону / согласованные регионы доставки;https://правильные-технологии.рф/#/catalog;order_request_success
+PT_retarget;Корзина без заявки;РСЯ;Ростов-на-Дону / согласованные регионы доставки;https://правильные-технологии.рф/#/catalog;order_request_success
