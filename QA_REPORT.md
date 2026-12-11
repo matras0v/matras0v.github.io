@@ -22,3 +22,15 @@ Use `tests/README.md` and the two saved Playwright checks. Representative render
 ## Release
 
 Implementation commit `8a893f7` pushed to `origin/main`; GitHub Pages build succeeded. Public https://matras0v.github.io/ verified in a fresh Chromium session: EN/RU × 390/1440 × all three featured projects (12 states), four PT case states, case language switching, return links, concept escape and primary WhatsApp SVG/destination. Zero page errors and HTTP errors. Live captures visually inspected. Final deployment details are preserved in PROJECT_STATE.md.
+
+
+## Five-showcase refresh · 2026-12-11
+
+Implementation: `b9d66c408cab3cfba6024fa7a0d9a7ddd84f4967`. GitHub Pages built successfully at 22:42 MSK. Only the MATRASOV portfolio was modified.
+
+- Desktop/mobile production references inspected read-only for Snowzan, ShineMate and Pravilnye Tekhnologii. Current authentic interfaces captured locally as optimized WebP; obsolete active PT blue-gray previews removed.
+- Local and live acceptance: 84 states, EN/RU at 320, 375, 390, 430, 768, 1440 and 1920 pixels across the homepage and all five updated cases. Zero broken images, page overflow, scoped title/button clipping, page errors or failing same-origin requests. Screenshot galleries and project covers visually inspected on desktop/mobile.
+- Seven live real-time carousel groups passed: full autoplay cycle/wrap, arrows and reading hold, pause/play, focus/hover, offscreen/background pause, touch swipe/manual default and reduced motion. Mobile image panning runs independently and stops immediately for reduced motion.
+- H&M canvas pixel output changed after real pointer drags in EN/RU at 390/1440. Original standalone concept and interaction source remained unchanged. Local 16-group routing/locale/bot regression also passed.
+- All 64 changed deployed implementation files matched committed SHA-256. Implementation evidence: `/private/tmp/matrasov-showcase-qa`; live responsive screenshots/results: `/private/tmp/matrasov-showcase-live`.
+- Limitation: GrimeVPN phone uses its existing onboarding demonstration, explicitly labeled. No authenticated Telegram screenshot was available. No private accounts, access keys or customer data were used. Tests use Chromium viewports; native Safari and physical devices were not tested.
