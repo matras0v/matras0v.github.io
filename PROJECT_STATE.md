@@ -86,3 +86,13 @@ Actual checkout: /Users/vadimivancenko/Desktop/сайты/portfolio (chat cwd is
 - Local Chromium verified 24 layout states (320–1440 px, EN/RU), dashboard filters, calculator defaults/zero/reset and negative contribution, 18 material previews, 20 files, both ZIPs, 49 external destinations, and all 16 existing interaction regression groups.
 - Published c3aef49 to GitHub Pages main on 2026-12-12 at 06:06 MSK. The exact Russian URL /work/marketing/?lang=ru matched the committed HTML byte for byte. Production Chromium passed the 24 layout states, both locales, chart and calculator checks, 18 previews, 20 files, both ZIP downloads and existing project routes.
 - Localized the Pravilnye Tekhnologii project name across featured slides, selected work, case titles and metadata, marketing cards and related links. Existing production captures and URLs retained. Chromium checked EN → RU → EN without reload at 390 and 1440 px and confirmed Cyrillic rendering with the existing Helvetica Neue fallback.
+
+## Website Design Directions · 2026-12-12
+- Added a bilingual section at `#directions`, linked from `#work`. The Detail Project and Ferguson Mobile Detail are labeled as external references. The concept previews use original generated automotive imagery and portfolio UI. A sample package selector works without collecting data.
+- The contact CTA selects the reference and fills in localized WhatsApp and email drafts while retaining the existing recipients. Clearing the selection restores the original links.
+- Local Chromium verified EN/RU at 320–1920 px, language switching without reload, both contact choices, package selection, hover/reduced motion, assets, and the five existing project routes. Both external sites returned HTTP 200 on desktop and mobile. All 16 existing interaction regression groups passed.
+- Local changes are ready for review. GitHub Pages publication is awaiting explicit confirmation.
+
+## Social preview · 2026-12-12
+- Created three 1200×630 treatments using fresh browser captures from Snowzan and Pravilnye Tekhnologii. Recommended A (Luxury Automotive): live English Snowzan desktop site and the mobile quote calculator after selecting an SUV. Reviewed all three at 400×210 and 300×158 and prepared a dark Instagram Direct illustration. Review artifacts: `/private/tmp/matrasov-social` and the session visualization folder `social-preview/`.
+- Root HTML has static Open Graph and Twitter metadata pointing to `https://matras0v.github.io/assets/matrasov-social-premium-v3.jpg`. The updated preview and prior Website Design Directions work are local pending approval. Social app caches remain unverified until publishing.
