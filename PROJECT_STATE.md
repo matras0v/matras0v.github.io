@@ -79,3 +79,8 @@ Actual checkout: /Users/vadimivancenko/Desktop/сайты/portfolio (chat cwd is
 
 - Published with explicit user approval: commit 8e82301 on GitHub Pages main, built 2026-12-12 00:04 MSK. Live Chromium QA passed 18 EN/RU states (320/390/1440), locale round trips, internal links, and both ZIP plus all 12 individual file downloads matched source. Verified the marketing anchor, three carousel slides and all five existing cases on production.
 - Marketing navigation follow-up: added Marketing / Продвижение to desktop and mobile section navigation; RU heading is Яндекс Директ и интернет-маркетинг. Canonical section routes use /#marketing or /?lang=ru#marketing. The two strategy pages and downloadable materials are unchanged. Local browser QA passed seven menu configurations and both cases.
+- Navigation commit 16c6f8d published via GitHub Pages main on 2026-12-12 at 02:03 MSK. Live Chromium verification passed seven menu configurations, both direct anchors, EN/RU switching, both case pages, both ZIP files and all 12 individual downloads.
+
+## Performance Marketing presentation · 2026-12-12
+- Dedicated EN/RU presentation at /work/marketing/, with portfolio anchor preserved and a prominent link. Includes workflow, acquisition diagram, an explicitly synthetic dashboard and consultation links. Expanded cases include public competitor research, 39/56 commercial phrases, 10/14 ad groups, interactive economics, complete material previews and ten-file downloads. No campaign launches or client-site edits.
+- Local Chromium verified 24 layout states (320–1440 px, EN/RU), dashboard filters, calculator defaults/zero/reset and negative contribution, 18 material previews, 20 files, both ZIPs, 49 external destinations, and all 16 existing interaction regression groups.

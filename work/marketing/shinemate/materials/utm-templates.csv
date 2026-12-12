@@ -1,0 +1,4 @@
+﻿Применение;Шаблон / пример;Проверка
+ЕПК: параметры URL;utm_source=yandex&utm_medium=cpc&utm_campaign={campaign_id}&utm_content={ad_id}.{gbid}.{source_type}&utm_term={keyword};Проверить подстановку и сохранение yclid после перехода.
+Посадочная;https://shinemate-russia.ru/catalog/da/ex620?utm_source=yandex&utm_medium=cpc;Сверить итоговую ссылку. Для hash-навигации параметры должны идти до #.
+РСЯ и товарные объявления;utm_source=yandex&utm_medium=cpc&utm_campaign={campaign_id}&utm_content={ad_id}.{gbid}.{source_type};"keyword может отсутствовать; группировать по campaign/ad/group/source."

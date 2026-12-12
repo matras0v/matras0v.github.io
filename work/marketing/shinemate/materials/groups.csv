@@ -14,3 +14,4 @@ SM_search_local;Локальный контакт;Поиск;Москва и Р�
 SM_search_b2b;Оптовые закупки;Поиск;Подтверждённые регионы B2B, раздельно от розницы;https://shinemate-russia.ru/wholesale;wholesale_lead_success
 SM_retarget;Модели без обращения;РСЯ;Москва / Ростов-на-Дону / согласованные регионы доставки;https://shinemate-russia.ru/catalog;retail_lead_success
 SM_retarget;Опт без обращения;РСЯ;Москва / Ростов-на-Дону / согласованные регионы доставки;https://shinemate-russia.ru/wholesale;wholesale_lead_success
+SM_search_transaction;Транзакционные · запрос прайса;Поиск;Согласованный регион обслуживания;https://shinemate-russia.ru/contacts;retail_lead_success
