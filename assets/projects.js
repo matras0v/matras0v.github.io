@@ -63,9 +63,9 @@ window.MATRASOV_PROJECTS = [
 (function(){
  var root=new URL('./',document.currentScript.src);
  window.MATRASOV_ART={
-  snowzan:{desktop:'captures/snowzan-home-desktop.webp',mobile:'captures/snowzan-scroll-mobile.webp'},
-  shinemate:{desktop:'captures/shinemate-home-desktop.webp',mobile:'captures/shinemate-scroll-mobile.webp'},
-  pt:{desktop:'captures/pt-home-desktop.webp',mobile:'captures/pt-scroll-mobile.webp'},
+  snowzan:{desktop:'captures/editorial-snowzan.webp',mobile:'captures/snowzan-scroll-mobile.webp'},
+  shinemate:{desktop:'captures/editorial-shinemate.webp',mobile:'captures/shinemate-scroll-mobile.webp'},
+  pt:{desktop:'captures/editorial-pt.webp',mobile:'captures/pt-scroll-mobile.webp'},
   hm:{desktop:'../work/hm-polishing/cover/hm-{lang}-desktop-v3.webp',mobile:'../work/hm-polishing/cover/hm-{lang}-mobile-v3.webp'},
   grime:{desktop:'../work/grimevpn-case/showcase/grime-{lang}-desktop-violet.webp',mobile:'../work/grimevpn-case/showcase/grime-{lang}-mobile-violet.webp'}
  };
