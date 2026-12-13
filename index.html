@@ -1755,6 +1755,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
 </style>
 <link rel="stylesheet" href="assets/editorial.css?v=capture-repair">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/studio-v3.css">
 </head>
 
 <body>
@@ -1813,12 +1814,12 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
   <p class="ghost-word par" data-par="-.10" data-pointer=".5" aria-hidden="true">MATRAS0V</p>
   <div class="hero-copy">
     <p class="eyebrow mono hero-seq"><span class="dot" aria-hidden="true"></span> <i data-i18n="hero-eyebrow">Independent web design &amp; development</i></p>
-    <h1 class="lines"><span class="ln"><i data-i18n="hero-h1-1">Websites built&nbsp;</i></span> <span class="ln"><i data-i18n="hero-h1-2">for the way&nbsp;</i></span> <span class="ln"><i data-i18n="hero-h1-3">you do <em>business.</em></i></span></h1>
+    <h1 class="lines"><span class="ln"><i data-i18n="hero-h1-1">Custom websites</i></span> <span class="ln"><i data-i18n="hero-h1-2">for your</i></span> <span class="ln"><i data-i18n="hero-h1-3"><em>business.</em></i></span></h1>
   </div>
 
   <div class="hero-bar hero-seq" style="--d:.40s">
     <div>
-      <p class="hero-sub" data-i18n="hero-sub">I build websites, pricing tools and booking flows for service businesses and specialist stores.</p>
+      <p class="hero-sub" data-i18n="hero-sub">I design and build websites for service businesses and specialist stores. Your customers can price a job, book a visit or find the right product on their phone.</p>
       <div class="hero-cta">
         <a class="btn btn-shimmer" href="#contact"><span data-i18n="hero-cta-start">Start a project</span></a>
         <a class="btn btn-ghost" href="#work"><span data-i18n="hero-cta-work">See the work</span></a>
@@ -1833,9 +1834,10 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
 
   <section class="featured" id="featured" aria-labelledby="featured-title">
     <div class="featured-heading"><h2 id="featured-title" data-i18n="featured-title">Featured client work</h2></div>
-    <div class="featured-tabs" role="tablist" aria-label="Live projects" data-i18n-attr="aria-label:feature-tabs-label"></div>
+    <span hidden id="feature-help" data-i18n="feature-help">Selecting a project stops automatic rotation. Use the arrow keys to browse.</span>
+    <div class="featured-tabs" aria-describedby="feature-help" role="tablist" aria-label="Live projects" data-i18n-attr="aria-label:feature-tabs-label"></div>
     <div class="featured-stage"></div>
-    <div class="featured-bottom"><span class="feature-status mono" role="status" aria-live="polite"></span><div class="feature-controls" role="group" aria-label="Featured project controls"><span class="feature-progress" aria-hidden="true"><i></i><i></i><i></i></span><button class="feature-prev feature-arrow" type="button" aria-label="Previous project"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 5-7 7 7 7M5 12h14"/></svg></button><button class="feature-pause mono" type="button" aria-pressed="false">Pause</button><button class="feature-next feature-arrow" type="button" aria-label="Next project"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 5 7 7-7 7M19 12H5"/></svg></button></div></div>
+    <span class="feature-status" role="status" aria-live="off"></span>
   </section>
 </section>
 
@@ -1846,7 +1848,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
       <span class="ln"><i data-i18n="work-h2">Selected client work</i></span>
 
     </h2>
-    <p data-i18n="work-p">Live websites for a mobile detailing business, a professional equipment distributor and a multi-brand store.</p>
+    <p data-i18n="work-p">Three businesses, three different buying decisions. Explore the websites and the choices behind them.</p>
     <a class="work-directions-link" href="#directions"><span data-i18n="dd-jump">Explore website design directions</span> <span aria-hidden="true">↓</span></a>
   </div>
 
@@ -1862,8 +1864,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
     <div class="sel-media rv-clip">
       <a class="frame" href="work/snowzan/" aria-label="Read the Snowzan case study">
 
-        <picture class="project-art" data-project-art="snowzan"><source media="(max-width:759px)" srcset="assets/captures/clean-snowzan-home-mobile.webp"><img src="assets/captures/clean-snowzan-home.webp" alt="snowzan first-screen presentation" loading="lazy" width="1440" height="960"></picture>
-        <picture class="editorial-inset snow-estimate"><source media="(max-width:799px)" srcset="assets/captures/editorial-snow-estimate-mobile.webp" width="740" height="283"><img src="assets/captures/editorial-snow-estimate.webp" width="740" height="311" loading="lazy" decoding="async" alt="Snowzan’s actual Full Detail price estimate" data-i18n-attr="alt:editorial-estimate-alt"></picture>
+        <picture class="studio-art"><source media="(max-width:759px)" srcset="assets/covers/snowzan-small.webp" width="800" height="860"><img src="assets/covers/snowzan.webp" width="1600" height="880" loading="lazy" decoding="async" alt=""></picture>
       </a>
     </div>
   </article>
@@ -1885,8 +1886,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
     <div class="sel-media rv-clip">
       <a class="frame" href="work/shinemate/" aria-label="Read the ShineMate Russia case study">
 
-        <picture class="project-art" data-project-art="shinemate"><source media="(max-width:759px)" srcset="assets/captures/clean-shinemate-home-mobile-frame.webp"><img src="assets/captures/clean-shinemate-home.webp" alt="shinemate first-screen presentation" loading="lazy" width="1440" height="960"></picture>
-        <img class="editorial-inset catalog-view" src="assets/captures/clean-shinemate-catalog.webp" width="1380" height="927" loading="lazy" decoding="async" alt="ShineMate Russia catalog" data-i18n-attr="alt:editorial-shinemate-alt">
+        <picture class="studio-art"><source media="(max-width:759px)" srcset="assets/covers/shinemate-small.webp" width="800" height="860"><img src="assets/covers/shinemate.webp" width="1600" height="880" loading="lazy" decoding="async" alt=""></picture>
       </a>
     </div>
   </article>
@@ -1895,15 +1895,14 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
       <h3 class="sel-name" data-i18n="pt-title">Pravilnye Tekhnologii</h3>
       <p class="sel-role" data-i18n="pt-role">A store for professional detailing supplies in Russia. The catalog brings chemicals, machines and accessories together so buyers can find products by job or brand.</p><div class="sel-links"><a class="btn" href="work/pravilnye-tekhnologii/"><span data-i18n="cta-read-case">Read the case</span></a><a class="btn btn-ghost" href="https://правильные-технологии.рф" target="_blank" rel="noopener"><span data-i18n="cta-open-live">Open the live site</span> ↗</a></div>
     </div>
-    <div class="sel-media"><a class="frame" href="work/pravilnye-tekhnologii/" aria-label="Pravilnye Tekhnologii — case study" data-i18n-attr="aria-label:pt-case-label"><picture class="project-art" data-project-art="pt"><source media="(max-width:759px)" srcset="assets/captures/clean-pt-home-mobile.webp"><img src="assets/captures/clean-pt-home.webp" alt="Pravilnye Tekhnologii catalog presentation" data-i18n-attr="alt:pt-catalog-alt" loading="lazy" width="1440" height="960"></picture>
-        <img class="editorial-inset catalog-view" src="assets/captures/clean-pt-catalog.webp" width="1380" height="927" loading="lazy" decoding="async" alt="Pravilnye Tekhnologii catalog" data-i18n-attr="alt:editorial-pt-alt"></a></div>
+    <div class="sel-media"><a class="frame" href="work/pravilnye-tekhnologii/" aria-label="Pravilnye Tekhnologii — case study" data-i18n-attr="aria-label:pt-case-label"><picture class="studio-art"><source media="(max-width:759px)" srcset="assets/covers/pt-small.webp" width="800" height="860"><img src="assets/covers/pt.webp" width="1600" height="880" loading="lazy" decoding="async" alt=""></picture></a></div>
   </article>
 </section>
 <section class="design-directions shell" id="directions" aria-labelledby="directions-heading">
   <div class="directions-inner">
     <header class="directions-head">
       <h2 id="directions-heading"><span data-i18n="dd-title">Website Design Directions</span></h2>
-      <p><span data-i18n="dd-sub">Explore design directions and features we can bring to your business.</span></p>
+      <p><span data-i18n="dd-sub">Two detailing websites worth a closer look. Pick the approach that suits your customers.</span></p>
     </header>
     <p class="directions-disclosure" data-i18n="editorial-ref">External references, with original concept previews by MATRASOV.</p>
     <div class="directions-grid">
@@ -1969,7 +1968,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
 <div class="pm-home-inner">
 <h2 id="pm-heading"><span data-i18n="pm-title">Performance Marketing</span>
 </h2>
-<p class="pm-home-lede"><span data-i18n="pm-lede">I work with Russian and international businesses on websites, analytics and search campaign planning. These two demonstration strategies use Yandex Direct for existing Russian websites.</span>
+<p class="pm-home-lede"><span data-i18n="pm-lede">How does a search turn into a qualified enquiry? These two Yandex Direct plans show the ads, landing pages and measurement I would use for real Russian catalogs.</span>
 </p>
 <div class="pm-actions"><a class="btn btn-key" href="work/marketing/"><span data-i18n="pm-full">Explore the marketing presentation</span> ↗</a></div>
 <ul class="pm-services">
@@ -2016,7 +2015,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
         <a class="btn btn-ghost" href="work/hm-polishing/#demo"><span data-i18n="cta-try-polisher">Try the polisher</span></a></div>
     </div>
     <div class="sel-media rv-clip">
-      <a class="frame hm-cover" href="work/hm-polishing/" aria-label="Read the H&amp;M Car Polishing concept case study"><picture class="hm-cover-art" data-hm-cover><source media="(max-width:759px)" srcset="work/hm-polishing/cover/hm-en-mobile-v3.webp"><img src="work/hm-polishing/cover/hm-en-desktop-v3.webp" alt="H&amp;M paint-correction concept — photographic paint-correction concept" width="1280" height="820" loading="lazy"></picture></a>
+      <a class="frame hm-cover" href="work/hm-polishing/" aria-label="Read the H&amp;M Car Polishing concept case study"><picture class="studio-art"><source media="(max-width:759px)" srcset="assets/covers/hm-small.webp" width="800" height="860"><img src="assets/covers/hm.webp" width="1600" height="880" loading="lazy" decoding="async" alt=""></picture></a>
     </div>
   </article>
 
@@ -2024,7 +2023,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
   <article class="select s-03" style="--lit:rgba(168,85,247,.5)">
     <div class="sel-head rv">
       <h3 class="sel-name">GrimeVPN</h3>
-      <p class="sel-role" data-i18n="sel03-role">A Telegram product I designed and built. The bot handles subscriptions, issues VPN keys and lets customers manage their devices.</p>
+      <p class="sel-role" data-i18n="sel03-role">There is no app. There is a chat. I built the website and Telegram bot where subscribers connect devices and manage their plan.</p>
       <div class="sel-links">
         <a class="btn" href="work/grimevpn-case/"><span data-i18n="cta-read-case">Read the case</span></a>
         <a class="btn btn-ghost" href="work/grimevpn/"><span data-i18n="cta-open-site">Open the site</span></a>
@@ -2033,7 +2032,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
     <div class="sel-media rv-clip">
       <a class="frame grime-cover" href="work/grimevpn-case/" aria-label="Read the GrimeVPN case study">
 
-        <picture class="product-cover-art" data-project-art="grime"><source media="(max-width:759px)" srcset="work/grimevpn-case/showcase/grime-en-mobile-violet.webp"><img src="work/grimevpn-case/showcase/grime-en-desktop-violet.webp" width="1440" height="960" alt="GrimeVPN website alongside the actual Telegram bot menu" loading="lazy"></picture>
+        <picture class="studio-art" data-grime-cover><source media="(max-width:759px)" srcset="assets/covers/grime-small.webp" width="800" height="860"><img src="assets/covers/grime.webp" width="1600" height="880" loading="lazy" decoding="async" alt=""></picture>
       </a>
     </div>
   </article>
@@ -2044,14 +2043,14 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
   <div class="obj-wrap" aria-hidden="true"><i class="obj obj-pane par" data-par=".07" data-pointer=".3"></i></div>
   <div class="band-head">
     <h2 class="lines rv"><span class="ln"><i data-i18n="sheet-h2">Design experiments</i></span></h2>
-    <p data-i18n="sheet-p">Working websites for imagined brands, from a treatment price calculator to a restaurant reservation flow.</p>
+    <p data-i18n="sheet-p">Five working concepts. Plan a treatment, explore a residence, shop a look or reserve a table.</p>
   </div>
 
   <div class="sheet">
     <a class="cell rv" href="work/lumen/" style="--lit:rgba(127,209,185,.4)">
       <div class="frame" data-live="work/lumen/index.html" data-vh="900/780" style="--win-m:1/1.3">
 
-        <div class="window"><iframe title="Live preview of the Lumen site" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div>
+        <picture class="concept-print"><source media="(max-width:759px)" srcset="assets/covers/lumen-small.webp" width="800" height="860"><img src="assets/covers/lumen.webp" width="1600" height="880" loading="lazy" alt=""></picture><div class="window"><iframe title="Live preview of the Lumen site" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div>
       </div>
 
       <h3 class="cell-name">Lumen</h3>
@@ -2061,7 +2060,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
     <a class="cell rv" href="work/aurelis/" style="--lit:rgba(47,93,102,.5)">
       <div class="frame" data-live="work/aurelis/index.html" data-vh="900/800" style="--win-m:1/1.5">
 
-        <div class="window"><iframe title="Live preview of the Aurelis site" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div>
+        <picture class="concept-print"><source media="(max-width:759px)" srcset="assets/covers/aurelis-small.webp" width="800" height="860"><img src="assets/covers/aurelis.webp" width="1600" height="880" loading="lazy" alt=""></picture><div class="window"><iframe title="Live preview of the Aurelis site" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div>
       </div>
 
       <h3 class="cell-name">Aurelis</h3>
@@ -2071,7 +2070,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
     <a class="cell rv" href="work/lucienne/" style="--lit:rgba(110,74,47,.5)">
       <div class="frame" data-live="work/lucienne/index.html" data-vh="900/820" style="--win-m:1/1.55">
 
-        <div class="window"><iframe title="Live preview of the Lucienne site" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div>
+        <picture class="concept-print"><source media="(max-width:759px)" srcset="assets/covers/lucienne-small.webp" width="800" height="860"><img src="assets/covers/lucienne.webp" width="1600" height="880" loading="lazy" alt=""></picture><div class="window"><iframe title="Live preview of the Lucienne site" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div>
       </div>
 
       <h3 class="cell-name">Lucienne</h3>
@@ -2081,7 +2080,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
     <a class="cell rv" href="work/ember-oak/" style="--lit:rgba(224,138,80,.5)">
       <div class="frame" data-live="work/ember-oak/index.html" data-vh="900/820" style="--win-m:1/1.72">
 
-        <div class="window"><iframe title="Live preview of the Ember and Oak site" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div>
+        <picture class="concept-print"><source media="(max-width:759px)" srcset="assets/covers/ember-oak-small.webp" width="800" height="860"><img src="assets/covers/ember-oak.webp" width="1600" height="880" loading="lazy" alt=""></picture><div class="window"><iframe title="Live preview of the Ember and Oak site" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div>
       </div>
 
       <h3 class="cell-name">Ember &amp; Oak</h3>
@@ -2091,7 +2090,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
     <a class="cell rv" href="work/lustre/" style="--lit:rgba(150,170,200,.42)">
       <div class="frame" data-live="work/lustre/index.html" data-vh="900/780" style="--win-m:1/1.44">
 
-        <div class="window"><iframe title="Live preview of the LUSTRE site" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div>
+        <picture class="concept-print"><source media="(max-width:759px)" srcset="assets/covers/lustre-small.webp" width="800" height="860"><img src="assets/covers/lustre.webp" width="1600" height="880" loading="lazy" alt=""></picture><div class="window"><iframe title="Live preview of the LUSTRE site" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe></div>
       </div>
 
       <h3 class="cell-name">LUSTRE</h3>
@@ -2123,7 +2122,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
     <div class="step rv">
       <p class="step-no" aria-hidden="true">01</p>
       <h3 data-i18n="step01-title">You talk, I listen</h3>
-      <p data-i18n="step01-p">One call or one long message. What you sell, what you charge, who keeps asking you the same question on the phone. That question usually becomes the homepage.</p>
+      <p data-i18n="step01-p">Tell me what you sell and what people ask before they buy. We use those questions to decide what belongs on the site.</p>
     </div>
     <div class="step rv">
       <p class="step-no" aria-hidden="true">02</p>
@@ -2133,47 +2132,31 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
     <div class="step rv">
       <p class="step-no" aria-hidden="true">03</p>
       <h3 data-i18n="step03-title">It goes on your domain</h3>
-      <p data-i18n="step03-p">Under your accounts, with your passwords, which I never need. Then I hand you a plain-English page on how to change your own prices.</p>
+      <p data-i18n="step03-p">We publish on your domain. I hand over the source files and show you how to update the prices.</p>
     </div>
   </div>
 
   <div class="owns rv">
     <h3 class="lines rv"><span class="ln"><i data-i18n="owns-h3-1">You own it.</i></span><span class="ln"><i data-i18n="owns-h3-2">All of it.</i></span></h3>
     <ul>
-      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="owns-li1">The files live on your computer. Hand them to any developer and they'll understand them in a minute.</span></li>
-      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="owns-li2">Hosting is free at your size, on your own account. No monthly software, no licence, nothing to cancel.</span></li>
-      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="owns-li3">Your domain stays yours. I never hold it, and I never need your passwords.</span></li>
-      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="owns-li4">No page builder underneath. Nothing that can be taken away or start charging you later.</span></li>
+      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="owns-li1">You receive the source files and can share them with another developer.</span></li>
+      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="owns-li2">Hosting runs under your own account. We agree on the hosting costs before launch.</span></li>
+      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="owns-li3">You keep control of the domain and its renewal.</span></li>
+      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="owns-li4">You can edit or move the website without a page-builder subscription.</span></li>
     </ul>
   </div>
 </section>
 
 <!-- ============================================================= about -- -->
 <section class="band shell" id="about">
-  <div class="obj-wrap" aria-hidden="true">
-    <svg class="obj obj-arc par" data-par=".10" data-pointer=".45" viewBox="0 0 700 700">
-      <defs>
-        <linearGradient id="arcg" x1="0" y1="0" x2=".8" y2="1">
-          <stop offset="0"   stop-color="#EFEBE3" stop-opacity="0"/>
-          <stop offset=".34" stop-color="#EFEBE3" stop-opacity=".34"/>
-          <stop offset=".62" stop-color="#8E7BFF" stop-opacity=".22"/>
-          <stop offset="1"   stop-color="#EFEBE3" stop-opacity="0"/>
-        </linearGradient>
-      </defs>
-      <circle cx="350" cy="350" r="300" fill="none" stroke="url(#arcg)" stroke-width="1.25"/>
-      <circle cx="350" cy="350" r="300" fill="none" stroke="url(#arcg)" stroke-width="26" opacity=".16"/>
-      <circle cx="350" cy="350" r="212" fill="none" stroke="url(#arcg)" stroke-width="1" opacity=".55"/>
-    </svg>
-  </div>
-  <p class="ghost-word par" data-par="-.11" data-pointer=".3" aria-hidden="true">VADIM</p>
   <div class="band-head"><h2 class="lines rv"><span class="ln"><i data-i18n="about-h2">About</i></span></h2></div>
-  <p class="about-lead rv" data-i18n="about-lead">I'm <strong>Vadim Ivanchenko</strong>. I work alone, which is the point: you talk to the person building the thing, and nothing gets lost between a strategist, a designer and a developer who have never met your customers.</p>
+  <p class="about-lead rv" data-i18n="about-lead">Vadim <em>Ivanchenko.</em></p>
   <div class="about-grid">
     <div>
-      <p data-i18n="about-p1">Most of my clients run a business where the phone ringing is the whole job. A detailing bay. A polishing shop. A clinic. They don't need a brand system. They need a page that answers the three questions every caller asks, before the call.</p>
+      <p data-i18n="about-p1">I’m an independent web designer and developer. When we work together, you speak directly with the person designing the screens and writing the code.</p>
     </div>
     <div>
-      <p data-i18n="about-p2">I write every site by hand, in plain HTML and CSS. That's not nostalgia — it's why the pages load instantly on a phone in a parking lot, why there's no monthly bill, and why <strong>you can walk away from me at any time</strong> and take the whole thing with you.</p>
+      <p data-i18n="about-p2">I start with the question your customers bring to you. Sometimes the answer is a clear price list. Sometimes it takes a calculator or a product finder. I design that part first and stay involved after launch.</p>
       <p data-i18n="about-p3">I’m based in Russia and work remotely with businesses in the US, Russia, UAE and worldwide, in English or Russian.</p>
     </div>
   </div>
@@ -2184,8 +2167,8 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
   <div class="obj-wrap" aria-hidden="true"><i class="obj obj-sheet par" data-par=".09" data-pointer=".4"></i></div>
   <div class="contact-in">
    <div class="contact-say">
-    <h2 class="lines rv"><span class="ln"><i data-i18n="contact-h2-1">Let’s build a</i></span><span class="ln"><i data-i18n="contact-h2-2">better website.</i></span></h2>
-    <p data-i18n="contact-p">Tell me what your business does and what customers should be able to do on your site. We can start there.</p>
+    <h2 class="lines rv"><span class="ln"><i data-i18n="contact-h2-1">What are you</i></span><span class="ln"><i data-i18n="contact-h2-2">building next?</i></span></h2>
+    <p data-i18n="contact-p">Tell me about your business and the next step you want customers to take. A link to your current site is a good place to start.</p>
     <p class="contact-note mono" data-i18n="contact-note">Projects worldwide · English / Русский</p>
    </div>
    <div class="contact-rail">
@@ -2193,16 +2176,13 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
       <p role="status"><span data-i18n="dd-selected">Selected direction</span>: <strong data-direction-selected></strong></p>
       <button type="button"><span data-i18n="dd-clear">Clear selection</span></button>
     </div>
-    <div class="hero-cta">
-      <a class="btn btn-shimmer btn-lg" href="https://wa.me/79184134820?text=Hi%20Vadim%20%E2%80%94%20I%20saw%20your%20site%20and%20I%27d%20like%20a%20website%20for%20my%20business." target="_blank" rel="noopener">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.8h-.02a9.8 9.8 0 0 1-4.99-1.37l-.36-.21-3.71.97 1-3.62-.24-.37a9.8 9.8 0 0 1-1.5-5.23c0-5.4 4.4-9.8 9.82-9.8a9.75 9.75 0 0 1 6.93 2.88 9.72 9.72 0 0 1 2.87 6.93c0 5.4-4.4 9.8-9.8 9.8M20.5 3.5A11.75 11.75 0 0 0 12.05 0C5.54 0 .25 5.29.24 11.79c0 2.08.55 4.1 1.58 5.9L.14 24l6.45-1.69a11.8 11.8 0 0 0 5.46 1.34h.01c6.5 0 11.79-5.29 11.8-11.79 0-3.15-1.23-6.11-3.46-8.34"/></svg>
-        <span data-i18n="cta-message-wa">Message on WhatsApp</span>
-        <span class="arrow">↗</span>
-      </a>
-    </div>
-    <p class="rail-cap mono" data-i18n="rail-cap">Other ways to reach me</p>
     <div class="channels">
-      <a class="chan" href="https://t.me/matras0v" target="_blank" rel="noopener">
+<a class="chan" href="https://wa.me/79184134820?text=Hi%20Vadim%20%E2%80%94%20I%20saw%20your%20site%20and%20I%27d%20like%20a%20website%20for%20my%20business." target="_blank" rel="noopener">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.8h-.02a9.8 9.8 0 0 1-4.99-1.37l-.36-.21-3.71.97 1-3.62-.24-.37a9.8 9.8 0 0 1-1.5-5.23c0-5.4 4.4-9.8 9.82-9.8a9.75 9.75 0 0 1 6.93 2.88 9.72 9.72 0 0 1 2.87 6.93c0 5.4-4.4 9.8-9.8 9.8M20.5 3.5A11.75 11.75 0 0 0 12.05 0C5.54 0 .25 5.29.24 11.79c0 2.08.55 4.1 1.58 5.9L.14 24l6.45-1.69a11.8 11.8 0 0 0 5.46 1.34h.01c6.5 0 11.79-5.29 11.8-11.79 0-3.15-1.23-6.11-3.46-8.34"/></svg>
+        <span>WhatsApp</span>
+        <span class="chan-h">↗</span>
+      </a>
+<a class="chan" href="https://t.me/matras0v" target="_blank" rel="noopener">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.94 24a12 12 0 1 0 0-24 12 12 0 0 0 0 24M5.49 11.73l11.57-4.46c.54-.2 1.01.13.84.94l-1.97 9.28c-.15.66-.54.82-1.09.51l-3-2.21-1.45 1.39c-.16.16-.3.3-.61.3l.21-3.06 5.58-5.04c.24-.21-.05-.33-.37-.12l-6.9 4.34-2.97-.93c-.65-.2-.66-.64.13-.94"/></svg>
         <span data-i18n="chan-telegram">Telegram</span> <span class="chan-h">@matras0v</span>
       </a>
@@ -2230,10 +2210,11 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
 
 <script src="assets/i18n.js"></script>
 <script src="assets/projects.js?v=capture-repair-2"></script>
-<script src="assets/showcase.js?v=editorial" defer></script>
+<script src="assets/showcase.js?v=studio-v3" defer></script>
 <script>
 window.I18N_HOME_RU = {
   "editorial-services": "Возможности сайта",
+  "feature-help": "Выберите проект, чтобы остановить автопоказ. Переключайте проекты клавишами со стрелками.",
   "editorial-ref": "Внешние дизайн-референсы и авторские превью MATRASOV.",
   "editorial-estimate-alt": "Реальный расчёт стоимости услуги Full Detail на сайте Snowzan",
   "editorial-shinemate-alt": "Каталог ShineMate Russia",
@@ -2268,7 +2249,7 @@ window.I18N_HOME_RU = {
   "dd-mobile-tag1": "Допуслуги",
   "dd-mobile-tag2": "Онлайн-запись",
   "dd-title": "Концепции дизайна сайтов",
-  "dd-sub": "Посмотрите варианты дизайна и функционала, которые мы можем реализовать для вашего бизнеса.",
+  "dd-sub": "Два подхода к сайту детейлинга. Посмотрите, какой из них ближе вашим клиентам.",
   "dd-features": "Что можно добавить на сайт",
   "dd-purpose": "Помогите клиентам сравнить услуги, понять стоимость и сразу перейти к заявке или записи.",
   "dd-feature0": "Индивидуальный дизайн сайта",
@@ -2288,7 +2269,7 @@ window.I18N_HOME_RU = {
   "pm-jump": "Интернет-маркетинг",
   "pm-full": "Смотреть презентацию продвижения",
   "pm-title": "Яндекс Директ и интернет-маркетинг",
-  "pm-lede": "Работаю с российскими и зарубежными проектами: от сайта и аналитики до подготовки поисковой рекламы. Ниже — две демонстрационные стратегии Яндекс Директа для действующих российских сайтов.",
+  "pm-lede": "Как проследить путь от поискового запроса до обращения? На примере двух российских каталогов показываю план кампаний в Яндекс Директе, посадочные страницы и настройку аналитики.",
   "pm-service0": "Разработка сайтов",
   "pm-service1": "Интернет-маркетинг",
   "pm-service2": "Яндекс Директ",
@@ -2311,10 +2292,10 @@ window.I18N_HOME_RU = {
   "nav-cta-full": "Начать проект &middot; Контакты",
   "nav-cta-short": "Контакты",
   "hero-eyebrow": "Независимый веб-дизайн и разработка",
-  "hero-h1-1": "Сайты, с которыми&nbsp;",
-  "hero-h1-2": "бизнесу проще&nbsp;",
-  "hero-h1-3": "работать с <em>клиентами.</em>",
-  "hero-sub": "Создаю сайты, калькуляторы стоимости и системы записи для сферы услуг и специализированных магазинов.",
+  "hero-h1-1": "Сайты",
+  "hero-h1-2": "для вашего",
+  "hero-h1-3": "<em>бизнеса.</em>",
+  "hero-sub": "Создаю сайты для сферы услуг и интернет-магазины. Клиент может рассчитать стоимость, выбрать товар или записаться с телефона.",
   "hero-cta-start": "Начать проект",
   "hero-cta-work": "Смотреть работы",
   "hero-note": "Или напишите мне прямо сейчас:",
@@ -2324,7 +2305,7 @@ window.I18N_HOME_RU = {
   "plate-live": "Работает &mdash; Snowzan Mobile Detailing, Финикс",
   "plate-built": "Построен за два дня &middot; работает на snowzan.com",
   "work-h2": "Клиентские проекты",
-  "work-p": "Действующие сайты для выездного детейлинга, поставщика профессионального оборудования и мультибрендового магазина.",
+  "work-p": "Как выбрать услугу, сравнить оборудование или собрать заказ. Три клиентских сайта с разными задачами.",
   "sel01-no": "Работа 01 / 03",
   "fact-where": "Город",
   "fact-builtin": "Срок",
@@ -2365,10 +2346,10 @@ window.I18N_HOME_RU = {
   "sel03-what": "Продукт в Telegram, собственная инициатива",
   "sel03-scope": "Продукт, бот, бэкенд, оплата, бренд, сайт",
   "sel03-status": "Работает — открыт для первых пользователей",
-  "sel03-role": "Мой продукт в Telegram. Бот оформляет подписки, выдаёт ключи VPN и помогает пользователям управлять устройствами.",
+  "sel03-role": "Весь сервис живёт в Telegram. Я сделал сайт и бота, в котором подписчики подключают устройства и управляют тарифом.",
   "cta-try-bot": "Попробовать бота",
   "sheet-h2": "Авторские концепции",
-  "sheet-p": "Работающие сайты для вымышленных брендов: от калькулятора стоимости процедур до бронирования столика.",
+  "sheet-p": "Пять работающих концептов. Рассчитайте стоимость процедуры, выберите квартиру, соберите образ или забронируйте столик.",
   "cell-lumen-frame": "Кадр 01 / 05",
   "cell-lumen-role": "Клиника эстетической медицины в Скоттсдейле — цены на процедуры считаются на сайте, без звонка.",
   "cell-aurelis-frame": "Кадр 02 / 05",
@@ -2382,25 +2363,25 @@ window.I18N_HOME_RU = {
   "how-h2": "Как это работает",
   "how-p": "Сначала определяем, что нужно клиентам, затем проверяем, удобно ли решать эти задачи на сайте.",
   "step01-title": "Вы рассказываете, я слушаю",
-  "step01-p": "Один звонок или одно длинное сообщение. Что вы продаёте, сколько это стоит, какой вопрос вам задают по телефону чаще всего. Обычно именно он становится главной страницей.",
+  "step01-p": "Обсудим, что вы продаёте и о чём спрашивают перед покупкой. Так мы поймём, какие страницы и инструменты нужны клиенту.",
   "step02-title": "Проверяем рабочую версию",
   "step02-p": "Откройте рабочую версию на телефоне, проверьте расчёт стоимости или запись и скажите, что стоит изменить.",
   "step03-title": "Сайт переезжает на ваш домен",
-  "step03-p": "На ваши аккаунты, с вашими паролями — они мне не нужны. После этого я даю простую инструкцию, как менять цены самостоятельно.",
+  "step03-p": "Запускаем сайт на вашем домене. Я передаю исходные файлы и показываю, как обновлять цены.",
   "owns-h3-1": "Это ваше.",
   "owns-h3-2": "Полностью.",
-  "owns-li1": "Файлы лежат на вашем компьютере. Отдайте их любому разработчику — он разберётся за минуту.",
-  "owns-li2": "Хостинг бесплатен при вашем объёме, на вашем же аккаунте. Ни подписки, ни лицензии, ничего отменять не нужно.",
-  "owns-li3": "Домен остаётся вашим. Я никогда его не держу у себя и никогда не прошу пароли.",
-  "owns-li4": "Никакого конструктора под капотом. Ничего, что можно забрать или начать брать за это деньги позже.",
+  "owns-li1": "Исходные файлы остаются у вас. Их можно передать другому разработчику.",
+  "owns-li2": "Хостинг оформляется на вас. Стоимость согласуем до запуска.",
+  "owns-li3": "Вы управляете доменом и его продлением.",
+  "owns-li4": "Сайт можно редактировать и переносить без подписки на конструктор.",
   "about-h2": "Обо мне",
-  "about-lead": "Я <strong>Вадим Иванченко</strong>. Работаю один — в этом и смысл: вы разговариваете с тем, кто делает сайт, и между стратегом, дизайнером и разработчиком, которые в глаза не видели ваших клиентов, ничего не теряется.",
-  "about-p1": "Для большинства моих клиентов звонок телефона — это и есть весь бизнес. Детейлинг-бокс. Студия полировки. Клиника. Им не нужна брендбук-система — им нужна страница, которая отвечает на три вопроса, которые задаёт каждый звонящий, ещё до звонка.",
-  "about-p2": "Я пишу каждый сайт вручную, на чистых HTML и CSS. Это не ностальгия — именно поэтому страницы открываются мгновенно на телефоне где-нибудь на парковке, поэтому нет ежемесячного счёта и поэтому <strong>вы можете уйти от меня в любой момент</strong>, забрав всё с собой.",
+  "about-lead": "Вадим <em>Иванченко.</em>",
+  "about-p1": "Я независимый дизайнер и разработчик. Мы с вами напрямую обсуждаем задачу, смотрим первые макеты и решаем, каким будет сайт.",
+  "about-p2": "Начинаю с вопросов ваших клиентов. Одним нужен понятный прайс, другим — подбор оборудования или расчёт услуги. С этого и строю сайт. После запуска помогаю с обновлениями.",
   "about-p3": "Живу в России и удалённо работаю с бизнесом из России, США, ОАЭ и других стран. Общаюсь на русском и английском.",
-  "contact-h2-1": "Сделаем сайт",
-  "contact-h2-2": "для вашего бизнеса.",
-  "contact-p": "Расскажите о вашем бизнесе и о том, что клиенты должны делать на сайте. От этого оттолкнёмся.",
+  "contact-h2-1": "Что будем",
+  "contact-h2-2": "создавать?",
+  "contact-p": "Расскажите о своём бизнесе и о том, что посетитель должен сделать на сайте. Если сайт уже есть, пришлите ссылку.",
   "contact-note": "Работаю с клиентами из разных стран · Русский / English",
   "cta-message-wa": "Написать в WhatsApp",
   "rail-cap": "Другие способы связи",
@@ -2909,7 +2890,7 @@ MLang.init(window.I18N_HOME_RU);
     ' float rim=pow(1.0-abs(n.z),1.8);',
     ' float ridge=abs(fract(h*4.0-t*0.015)-0.5);',
     ' float fold=smoothstep(0.462,0.5,ridge)*smoothstep(0.20,0.70,h);',
-    ' float amp=mix(0.28,1.0,uHero)+uEnd*uEnd*0.9;',
+    ' float amp=mix(0.78,1.12,uHero)+uEnd*uEnd*0.24;',
     /* Two pools of light on a graphite surface. The material is only
        visible where a light lands on it — every term below is multiplied
        by a falloff — so the page reads as one lit object in a dark room
@@ -2922,11 +2903,15 @@ MLang.init(window.I18N_HOME_RU);
     ' vec2 lq=vec2((lv.x-0.5)*asp,lv.y-0.5);',
     ' float fal2=exp(-dot(p-lq,p-lq)*(k*0.8));',
     ' float lit=max(fall,fal2*0.82);',
-    ' vec3 warm=vec3(0.90,0.39,0.18);',
+    ' vec3 warm=vec3(0.53,0.68,0.97);',
     /* deep, slightly cool black — the shadows are never neutral grey */
     ' vec3 col=vec3(0.020,0.020,0.025);',
     ' col+=vec3(0.022,0.021,0.028)*h*lit;',
     ' col+=vec3(0.09,0.14,0.28)*(1.0-lit)*(0.055*amp);',
+    ' float arc=p.y-0.19*sin(p.x*3.1+t*0.14)-0.25*p.x+0.07*sin(t*0.21);',
+    ' float silk=exp(-abs(arc+0.035*sin(p.x*6.0))*8.0);',
+    ' col+=mix(vec3(.13,.21,.38),vec3(.31,.22,.46),uv.x)*silk*(.24+.52*spec);',
+    ' col+=vec3(.36,.43,.58)*exp(-abs(arc)*54.0)*fall*.26;',
     ' col+=warm*spec*fall*(0.30*amp);',
     ' col+=mix(warm,vec3(1.0,0.86,0.72),0.35)*glint*fall*(1.05*amp);',
     ' col+=uAccent*spec*fal2*(0.34*amp);',
@@ -3000,14 +2985,15 @@ MLang.init(window.I18N_HOME_RU);
     }
 
     var reduce = matchMedia('(prefers-reduced-motion: reduce)');
-    var last = 0, minFrame = coarse ? 33 : 0;   /* phones hold 30fps, not 60 */
+    var last = 0, minFrame = coarse ? 65 : 38;   /* phones hold 30fps, not 60 */
 
     function frame(ts){
+      if(reduce.matches) return;
       requestAnimationFrame(frame);
       if(document.hidden) return;               /* pause completely in a background tab */
       if(ts - last < minFrame) return;
       last = ts;
-      if(!reduce.matches) state.t += 0.0042;
+      if(!reduce.matches) state.t += 0.012;
       /* pointer and accent are eased here, never written straight in — a
          cursor jump must not snap the light across the room. */
       state.ptr[0] += (state.ptrT[0] - state.ptr[0]) * 0.045;
@@ -3018,12 +3004,8 @@ MLang.init(window.I18N_HOME_RU);
 
     draw();
     cv.classList.add('on');
-    if(reduce.matches){
-      /* one still frame, then only redraw when something actually changes */
-      addEventListener('resize', draw, {passive:true});
-    } else {
-      requestAnimationFrame(frame);
-    }
+    if(!reduce.matches) requestAnimationFrame(frame);
+    reduce.addEventListener('change', function(){ if(!reduce.matches) requestAnimationFrame(frame); else draw(); });
     addEventListener('resize', function(){ size(); draw(); }, {passive:true});
 
     return {
@@ -3224,6 +3206,7 @@ MLang.init(window.I18N_HOME_RU);
 })();
 </script>
 <script src="assets/project-visuals.js?v=20261211" defer></script>
+<script src="assets/contacts.js" defer></script>
 <script src="assets/design-directions.js" defer></script>
 </body>
 </html>

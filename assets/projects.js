@@ -69,5 +69,5 @@ window.MATRASOV_PROJECTS = [
   hm:{desktop:'../work/hm-polishing/cover/hm-{lang}-desktop-v3.webp',mobile:'../work/hm-polishing/cover/hm-{lang}-mobile-v3.webp'},
   grime:{desktop:'../work/grimevpn-case/showcase/grime-{lang}-desktop-violet.webp',mobile:'../work/grimevpn-case/showcase/grime-{lang}-mobile-violet.webp'}
  };
- window.MATRASOV_MEDIA=function(pic,id,lang){var a=MATRASOV_ART[id];if(!a)return;pic.querySelector('source').srcset=new URL(a.mobile.replace('{lang}',lang),root).href;pic.querySelector('img').src=new URL(a.desktop.replace('{lang}',lang),root).href;};
+ window.MATRASOV_MEDIA=function(pic,id,lang){var a=MATRASOV_ART[id];if(id==='grime'){var name='covers/grime'+(lang==='ru'?'-ru':'');a={desktop:name+'.webp',mobile:name+'-small.webp'};}if(!a)return;pic.querySelector('source').srcset=new URL(a.mobile.replace('{lang}',lang),root).href;pic.querySelector('img').src=new URL(a.desktop.replace('{lang}',lang),root).href;};
 })();

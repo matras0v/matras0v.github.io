@@ -447,6 +447,10 @@ footer{border-top:1px solid var(--line2);padding:3.5rem 0 3rem}
   *{animation-duration:.01ms!important;transition-duration:.01ms!important}
   .rv{opacity:1;transform:none;filter:none}
 }
+
+.hero {position:relative;isolation:isolate;overflow:hidden}
+.hero::before {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#090b10 2%,rgba(9,11,16,.91) 29%,rgba(9,11,16,.15) 74%),url("../../assets/directions/studio.webp") center right / cover no-repeat}
+@media(max-width:760px){.hero::before{background:linear-gradient(0deg,#090b10 10%,rgba(9,11,16,.70) 59%,rgba(9,11,16,.13)),url("../../assets/directions/studio.webp") 62% top / auto 68% no-repeat}}
 </style>
 <script src="../../assets/locale-boot.js"></script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
