@@ -53,13 +53,11 @@
 @media (max-width:640px){ .legend .hint{margin-left:0;} }
 
 .stage{
-  position:relative;aspect-ratio:1600/854;overflow:hidden;border-radius:7px;background:#0A0A0C;
+  position:relative;overflow:hidden;border-radius:7px;background:#0A0A0C;
   cursor:ew-resize;box-shadow:inset 0 0 0 1px rgba(0,0,0,.55);
 }
-.stage iframe{
-  position:absolute;top:0;left:0;
-  width:1400px;height:1000px;max-width:none;border:0;
-  transform-origin:0 0;pointer-events:none;
+.stage .after-image{
+  display:block;width:100%;height:auto;
 }
 .stage .old{position:absolute;inset:0;width:var(--split,50%);overflow:hidden;background:#fff;}
 .stage .old::after{
@@ -68,7 +66,7 @@
   content:"";position:absolute;inset:0;pointer-events:none;
   background:linear-gradient(90deg, rgba(8,8,10,.14), rgba(8,8,10,0) 24%);
 }
-.stage .old img{position:absolute;top:0;left:0;width:var(--stageW,1000px);height:auto;max-width:none;}
+.stage .old img{position:absolute;top:0;left:0;width:var(--stageW,1000px);height:100%;object-fit:contain;object-position:top;max-width:none;}
 
 .handle{
   position:absolute;top:0;bottom:0;left:var(--split,50%);
@@ -115,13 +113,7 @@
   position:relative;overflow:hidden;border-radius:7px;background:#fff;
   box-shadow:inset 0 0 0 1px rgba(0,0,0,.4);
 }
-.stack .shot.tall{aspect-ratio:9/14;background:#08070C;}
 .stack .shot img{width:100%;height:auto;}
-.stack .shot iframe{
-  position:absolute;top:0;left:0;
-  width:var(--srcw,430px);height:2400px;max-width:none;border:0;
-  transform-origin:0 0;pointer-events:none;
-}
 .stack figcaption{
   display:flex;align-items:center;gap:9px;margin-top:11px;
   color:var(--ink-3);font-family:var(--f-mono);font-size:9.5px;
@@ -151,22 +143,12 @@
 .shots{display:grid;gap:10px;grid-template-columns:repeat(2,1fr);margin-top:var(--s4);}
 @media (min-width:600px){.shots{grid-template-columns:repeat(4,1fr);}}
 .shots img{
-  width:100%;aspect-ratio:3/4;object-fit:cover;
+  width:100%;aspect-ratio:3/4;object-fit:contain;
   border-radius:8px;background:var(--card);
   box-shadow:inset 0 0 0 1px rgba(0,0,0,.4), 0 18px 40px -26px rgba(0,0,0,.9);
 }
 
-/* Cut to reach the bottom of the site's first screen — at 1/1 the phone
-   band stopped halfway through "Get your price in 20 seconds", which is
-   the whole point of the page being shown. */
-.live-window{aspect-ratio:1/1.18;}
-@media (min-width:760px){ .live-window{aspect-ratio:16/10;} }
-.live-window iframe{
-  position:absolute;top:0;left:0;
-  width:var(--srcw,1400px);height:var(--srch,900px);max-width:none;
-  border:0;transform-origin:0 0;pointer-events:none;will-change:transform;
-}
-
+.live-window img{width:100%;height:auto;}
 /* The client's own words, at the scale of a statement rather than a caption. */
 .testimonial{
   position:relative;
@@ -252,7 +234,7 @@
   </div>
 </section>
 
-<section class="capture-opening wrap"><picture class="capture-art "><source media="(max-width:759px)" srcset="../../assets/captures/snowzan-scroll-mobile.webp"><img src="../../assets/captures/editorial-snowzan.webp" alt="Current Snowzan homepage: Mercedes, headline, estimate and trust indicators" loading="lazy"></picture><p class="capture-label" data-i18n="capture-original">Current production website · original English interface</p></section><!-- ======================================================== comparison -- -->
+<section class="capture-opening wrap"><picture class="capture-art "><source media="(max-width:759px)" srcset="../../assets/captures/clean-snowzan-home-mobile.webp"><img src="../../assets/captures/clean-snowzan-home.webp" alt="Current Snowzan homepage: Mercedes, headline, estimate and trust indicators" loading="lazy"></picture><p class="capture-label" data-i18n="capture-original">Current production website · original English interface</p></section><!-- ======================================================== comparison -- -->
 <section class="band band-deep" id="before-after">
   <div class="wrap">
     <div class="band-head split">
@@ -279,7 +261,7 @@
 
         <div class="eframe-win">
           <div class="stage" id="stage">
-            <iframe id="after" title="The Snowzan website as built" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe>
+            <img class="after-image" src="../../assets/captures/clean-snowzan-home.webp" alt="Snowzan’s current website" width="1680" height="1097" loading="lazy">
             <div class="old">
               <picture>
                 <source type="image/avif" srcset="img/gs-home-800.avif 800w, img/gs-home-1600.avif 1600w" sizes="100vw">
@@ -308,7 +290,7 @@
             </figure>
             <figure>
               <div class="shot tall">
-                <iframe id="afterM" title="The Snowzan website as built, phone layout" data-src="preview/index.html" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe>
+                <img src="../../assets/captures/clean-snowzan-home-mobile.webp" alt="Snowzan’s current website on a phone" loading="lazy">
               </div>
               <figcaption><i aria-hidden="true"></i><span data-i18n="tag-after">After</span><span data-i18n="figcap-after-sub">Live &middot; phone layout</span></figcaption>
             </figure>
@@ -397,7 +379,7 @@
        aria-label="Open the Snowzan website in a new tab">
 
       <div class="eframe-win live-window">
-        <iframe id="liveSite" title="Current Snowzan homepage capture" data-src="preview/index.html" loading="lazy" scrolling="no" tabindex="-1" aria-hidden="true"></iframe>
+        <picture><source media="(max-width:759px)" srcset="../../assets/captures/clean-snowzan-home-mobile.webp"><img src="../../assets/captures/clean-snowzan-home.webp" alt="Snowzan’s current website" loading="lazy"></picture>
       </div>
     </a>
 
@@ -441,7 +423,7 @@
   </div>
 </section>
 
-<section class="capture-section wrap"><div class="capture-heading"><h2 data-i18n="capture-estimate">An estimate before the message.</h2><p data-i18n="capture-estimate-p">The current instant estimate interface and service choices.</p></div><picture class="capture-art "><source media="(max-width:759px)" srcset="../../assets/captures/snowzan-estimate-mobile.webp"><img src="../../assets/captures/snowzan-section-1.webp" alt="The current instant estimate interface and service choices." loading="lazy"></picture></section><section class="capture-section wrap"><div class="capture-heading"><h2 data-i18n="capture-plans">Designed for the next visit.</h2><p data-i18n="capture-plans-p">Current maintenance plans, with clear next steps.</p></div><picture class="capture-art "><source media="(max-width:759px)" srcset="../../assets/captures/snowzan-maintenance-mobile.webp"><img src="../../assets/captures/snowzan-section-2.webp" alt="Current maintenance plans, with clear next steps." loading="lazy"></picture></section><section class="capture-section wrap"><div class="capture-heading"><h2 data-i18n="capture-work">Real cars. Real driveways.</h2><p data-i18n="capture-work-p">Recent work photography from the live project.</p></div><picture class="capture-art "><img src="../../assets/captures/snowzan-section-3.webp" alt="Recent work photography from the live project." loading="lazy"></picture></section><section class="next" id="contact">
+<section class="capture-section wrap"><div class="capture-heading"><h2 data-i18n="capture-estimate">An estimate before the message.</h2><p data-i18n="capture-estimate-p">The current instant estimate interface and service choices.</p></div><picture class="capture-art "><source media="(max-width:759px)" srcset="../../assets/captures/clean-snowzan-estimate-mobile.webp"><img src="../../assets/captures/clean-snowzan-estimate.webp" alt="The current instant estimate interface and service choices." loading="lazy"></picture></section><section class="capture-section wrap"><div class="capture-heading"><h2 data-i18n="capture-plans">Designed for the next visit.</h2><p data-i18n="capture-plans-p">Current maintenance plans, with clear next steps.</p></div><picture class="capture-art "><source media="(max-width:759px)" srcset="../../assets/captures/clean-snowzan-maintenance-mobile.webp"><img src="../../assets/captures/clean-snowzan-maintenance.webp" alt="Current maintenance plans, with clear next steps." loading="lazy"></picture></section><section class="capture-section wrap"><div class="capture-heading"><h2 data-i18n="capture-work">Real cars. Real driveways.</h2><p data-i18n="capture-work-p">Recent work photography from the live project.</p></div><picture class="capture-art "><source media="(max-width:759px)" srcset="../../assets/captures/clean-snowzan-work-mobile.webp"><img src="../../assets/captures/clean-snowzan-work.webp" alt="Recent work photography from the live project." loading="lazy"></picture></section><section class="next" id="contact">
   <div class="wrap next-grid">
     <div>
       <h2 data-i18n="next-h2">Same thing,<br>for your business.</h2>
@@ -566,49 +548,14 @@ MLang.init(window.I18N_SNOWZAN_RU);
 (function(){
   /* The year, the reveals and the control lighting are shared — case.js. */
 
-  /* --------------------------------------------------------- comparison
-     The old site is an image; the new one is the real thing. Both are laid
-     out at 1400px and scaled to the stage so they line up pixel for pixel. */
-  var stage  = document.getElementById('stage');
+  var stage = document.getElementById('stage');
   var handle = document.getElementById('handle');
-  var after  = document.getElementById('after');
   var oldImg = document.getElementById('oldImg');
-  var cmp    = document.getElementById('cmp');
-  var afterM = document.getElementById('afterM');
-  var split  = 50;
-
-  var desktop = matchMedia('(min-width: 760px)');
-
-  /* Only one of the two versions ever fetches the site. */
-  function pickVersion(){
-    if(desktop.matches){
-      if(!after.src) after.src = 'preview/index.html';
-    }else{
-      if(!afterM.src){
-        afterM.src = afterM.dataset.src;
-        afterM.addEventListener('load', fitMobile, {once:true});
-      }
-      fitMobile();
-    }
-  }
-  /* The real site's hero is viewport-height, so its heading and CTA sit
-     ~2000px down inside the fixed-height iframe render — a plain top-of-
-     frame crop would show nothing but the hero photo. AFTER_START moves
-     the "after" thumbnail down to where the actual page content is. */
-  var AFTER_START = 0;
-  function fitMobile(){
-    var shot = afterM.parentElement;
-    var sw = 430;
-    afterM.style.setProperty('--srcw', sw + 'px');
-    afterM.style.transform = 'scale(' + (shot.clientWidth / sw) + ') translateY(' + (-AFTER_START) + 'px)';
-  }
+  var cmp = document.getElementById('cmp');
+  var split = 50;
 
   function sizeStage(){
-    var w = stage.clientWidth;
-    after.style.transform = 'scale(' + (w/1400) + ')';
-    /* the old screenshot is a 16:9-ish capture — match its width to the stage */
-    oldImg.style.setProperty('--stageW', w + 'px');
-    oldImg.style.width = w + 'px';
+    oldImg.style.setProperty('--stageW', stage.clientWidth + 'px');
   }
   function setSplit(pct){
     split = Math.max(0, Math.min(100, pct));
@@ -643,52 +590,8 @@ MLang.init(window.I18N_SNOWZAN_RU);
     if(e.key === 'End'){ setSplit(100); e.preventDefault(); }
   });
 
-  sizeStage();
+  new ResizeObserver(sizeStage).observe(stage);
   setSplit(50);
-  pickVersion();
-  after.addEventListener('load', sizeStage);
-  oldImg.addEventListener('load', sizeStage);
-  desktop.addEventListener('change', function(){ pickVersion(); sizeStage(); });
-
-  /* ------------------------------------------------------------- live -- */
-  var liveFrame = document.getElementById('liveFrame');
-  var liveSite  = document.getElementById('liveSite');
-  /* The embed renders a real viewport rather than a 3400px box. That box
-     made this site's 100vh hero 3400px tall, so the band cut out of it was
-     one stretched slice — and the slice that scales is the photograph, so
-     the centrepiece of the case study was showing a car bonnet instead of
-     the design. At a true 900px viewport the hero composes exactly as it
-     does in a browser: mark, headline, both calls to action and the trust
-     row, in one frame. Nothing below the first screen is painted at this
-     height, so the still no longer pans — the two buttons under the frame
-     are how a visitor goes further, and they always were. */
-  function fitLive(){
-    var win = liveFrame.querySelector('.live-window');
-    var sw  = desktop.matches ? 1400 : 430;
-    var sh  = desktop.matches ? 934 : 860;
-    var startY = 0;
-    liveSite.style.setProperty('--srcw', sw + 'px');
-    liveSite.style.setProperty('--srch', sh + 'px');
-    var k = win.clientWidth / sw;
-    liveSite.dataset.scale = k;
-    liveSite.dataset.startY = startY;
-    liveSite.style.transform = 'scale(' + k + ') translateY(' + (-startY) + 'px)';
-  }
-  /* the second copy of the site costs a few megabytes: only fetch it if the
-     visitor actually scrolls this far */
-  new IntersectionObserver(function(en, o){
-    if(!en[0].isIntersecting) return;
-    liveSite.src = liveSite.dataset.src;
-    o.disconnect();
-  }, {rootMargin:'400px'}).observe(liveFrame);
-
-  fitLive();
-  liveSite.addEventListener('load', fitLive);
-
-  addEventListener('resize', function(){
-    clearTimeout(window.__t);
-    window.__t = setTimeout(function(){ sizeStage(); fitLive(); if(!desktop.matches) fitMobile(); }, 120);
-  }, {passive:true});
 })();
 </script>
 <script src="../../assets/projects.js?v=20261211"></script><script src="../../assets/project-visuals.js?v=20261211"></script></body>

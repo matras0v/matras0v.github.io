@@ -434,7 +434,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);}
     <div class="hero-row">
       <figure class="hero-fig rv">
         <picture>
-          <source type="image/avif" srcset="img/look1-700.avif 700w, img/look1-1400.avif 933w" sizes="(min-width:800px) 30vw, 100vw">
+          <source type="image/jpeg" srcset="img/look1-700.jpg 700w, img/look1-1400.jpg 933w" sizes="(min-width:800px) 30vw, 100vw">
           <img src="img/look1-700.jpg" width="700" height="1050" alt="A camel trench coat photographed in movement against a soft grey wall.">
         </picture>
       </figure>
@@ -444,7 +444,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);}
       </div>
       <figure class="hero-fig rv">
         <picture>
-          <source type="image/avif" srcset="img/knit1-700.avif 700w, img/knit1-1400.avif 933w" sizes="(min-width:800px) 30vw, 100vw">
+          <source type="image/jpeg" srcset="img/knit1-700.jpg 700w, img/knit1-1400.jpg 933w" sizes="(min-width:800px) 30vw, 100vw">
           <img src="img/knit1-700.jpg" width="700" height="1050" loading="lazy" alt="Cream cable knit folded over a warmer neutral knit.">
         </picture>
       </figure>
@@ -485,7 +485,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);}
     </div>
     <figure class="made-fig rv">
       <picture>
-        <source type="image/avif" srcset="img/still-700.avif 700w, img/still-1400.avif 1400w" sizes="(min-width:900px) 46vw, 100vw">
+        <source type="image/jpeg" srcset="img/still-700.jpg 700w, img/still-1400.jpg 1400w" sizes="(min-width:900px) 46vw, 100vw">
         <img src="img/still-1400.jpg" width="1400" height="933" loading="lazy" alt="Grey and black knitted fabric photographed in raking light.">
       </picture>
     </figure>
@@ -776,7 +776,7 @@ MLang.init(window.I18N_LUCIENNE_RU);
   function money(n){ return '€' + n.toLocaleString('en-GB'); }
   function pic(img, alt, sizes, cls){
     return '<picture>' +
-      '<source type="image/avif" srcset="img/'+img+'-700.avif 700w, img/'+img+'-1400.avif 1400w" sizes="'+sizes+'">' +
+      '<source type="image/jpeg" srcset="img/'+img+'-700.jpg 700w, img/'+img+'-1400.jpg 1400w" sizes="'+sizes+'">' +
       '<img src="img/'+img+'-700.jpg" loading="lazy" alt="'+esc(alt)+'"'+(cls?' class="'+cls+'"':'')+'>' +
     '</picture>';
   }

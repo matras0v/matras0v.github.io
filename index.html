@@ -1753,7 +1753,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
   .grain{display:none;}
 }
 </style>
-<link rel="stylesheet" href="assets/editorial.css">
+<link rel="stylesheet" href="assets/editorial.css?v=capture-repair">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 
@@ -1862,7 +1862,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
     <div class="sel-media rv-clip">
       <a class="frame" href="work/snowzan/" aria-label="Read the Snowzan case study">
 
-        <picture class="project-art" data-project-art="snowzan"><source media="(max-width:759px)" srcset="assets/captures/snowzan-scroll-mobile.webp"><img src="assets/captures/editorial-snowzan.webp" alt="snowzan first-screen presentation" loading="lazy" width="1440" height="960"></picture>
+        <picture class="project-art" data-project-art="snowzan"><source media="(max-width:759px)" srcset="assets/captures/clean-snowzan-home-mobile.webp"><img src="assets/captures/clean-snowzan-home.webp" alt="snowzan first-screen presentation" loading="lazy" width="1440" height="960"></picture>
         <picture class="editorial-inset snow-estimate"><source media="(max-width:799px)" srcset="assets/captures/editorial-snow-estimate-mobile.webp" width="740" height="283"><img src="assets/captures/editorial-snow-estimate.webp" width="740" height="311" loading="lazy" decoding="async" alt="Snowzan’s actual Full Detail price estimate" data-i18n-attr="alt:editorial-estimate-alt"></picture>
       </a>
     </div>
@@ -1885,8 +1885,8 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
     <div class="sel-media rv-clip">
       <a class="frame" href="work/shinemate/" aria-label="Read the ShineMate Russia case study">
 
-        <picture class="project-art" data-project-art="shinemate"><source media="(max-width:759px)" srcset="assets/captures/shinemate-scroll-mobile.webp"><img src="assets/captures/editorial-shinemate.webp" alt="shinemate first-screen presentation" loading="lazy" width="1440" height="960"></picture>
-        <img class="editorial-inset catalog-view" src="assets/captures/editorial-shinemate-catalog.webp" width="1380" height="927" loading="lazy" decoding="async" alt="ShineMate Russia catalog" data-i18n-attr="alt:editorial-shinemate-alt">
+        <picture class="project-art" data-project-art="shinemate"><source media="(max-width:759px)" srcset="assets/captures/clean-shinemate-home-mobile.webp"><img src="assets/captures/clean-shinemate-home.webp" alt="shinemate first-screen presentation" loading="lazy" width="1440" height="960"></picture>
+        <img class="editorial-inset catalog-view" src="assets/captures/clean-shinemate-catalog.webp" width="1380" height="927" loading="lazy" decoding="async" alt="ShineMate Russia catalog" data-i18n-attr="alt:editorial-shinemate-alt">
       </a>
     </div>
   </article>
@@ -1895,8 +1895,8 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
       <h3 class="sel-name" data-i18n="pt-title">Pravilnye Tekhnologii</h3>
       <p class="sel-role" data-i18n="pt-role">A store for professional detailing supplies in Russia. The catalog brings chemicals, machines and accessories together so buyers can find products by job or brand.</p><div class="sel-links"><a class="btn" href="work/pravilnye-tekhnologii/"><span data-i18n="cta-read-case">Read the case</span></a><a class="btn btn-ghost" href="https://правильные-технологии.рф" target="_blank" rel="noopener"><span data-i18n="cta-open-live">Open the live site</span> ↗</a></div>
     </div>
-    <div class="sel-media"><a class="frame" href="work/pravilnye-tekhnologii/" aria-label="Pravilnye Tekhnologii — case study" data-i18n-attr="aria-label:pt-case-label"><picture class="project-art" data-project-art="pt"><source media="(max-width:759px)" srcset="assets/captures/pt-scroll-mobile.webp"><img src="assets/captures/editorial-pt.webp" alt="Pravilnye Tekhnologii catalog presentation" data-i18n-attr="alt:pt-catalog-alt" loading="lazy" width="1440" height="960"></picture>
-        <img class="editorial-inset catalog-view" src="assets/captures/editorial-pt-catalog.webp" width="1380" height="927" loading="lazy" decoding="async" alt="Pravilnye Tekhnologii catalog" data-i18n-attr="alt:editorial-pt-alt"></a></div>
+    <div class="sel-media"><a class="frame" href="work/pravilnye-tekhnologii/" aria-label="Pravilnye Tekhnologii — case study" data-i18n-attr="aria-label:pt-case-label"><picture class="project-art" data-project-art="pt"><source media="(max-width:759px)" srcset="assets/captures/clean-pt-home-mobile.webp"><img src="assets/captures/clean-pt-home.webp" alt="Pravilnye Tekhnologii catalog presentation" data-i18n-attr="alt:pt-catalog-alt" loading="lazy" width="1440" height="960"></picture>
+        <img class="editorial-inset catalog-view" src="assets/captures/clean-pt-catalog.webp" width="1380" height="927" loading="lazy" decoding="async" alt="Pravilnye Tekhnologii catalog" data-i18n-attr="alt:editorial-pt-alt"></a></div>
   </article>
 </section>
 <section class="design-directions shell" id="directions" aria-labelledby="directions-heading">
@@ -2229,7 +2229,7 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
 </footer>
 
 <script src="assets/i18n.js"></script>
-<script src="assets/projects.js?v=editorial"></script>
+<script src="assets/projects.js?v=capture-repair"></script>
 <script src="assets/showcase.js?v=editorial" defer></script>
 <script>
 window.I18N_HOME_RU = {
@@ -2644,14 +2644,14 @@ MLang.init(window.I18N_HOME_RU);
      website rather than the website. So the source width follows the
      window — never wide enough to shrink the embedded site below roughly
      two-thirds, never narrow enough to drop it into its own mobile layout
-     (900 is the floor; every embedded site still composes as desktop
-     there). Phones keep the flat 430 so they get the real phone layout. */
+     (1120 is the floor, so wide concept navigation can fit
+     without clipping). Phones keep the flat 430 so they get the real phone layout. */
   function srcWidth(frame){
     if(innerWidth < 760) return 430;
     var win = frame && frame.querySelector('.window');
     var w = win ? win.clientWidth : 0;
     if(!w) return 1400;
-    return Math.max(900, Math.min(1400, Math.round(w / 0.68)));
+    return Math.max(1120, Math.min(1400, Math.round(w / 0.68)));
   }
 
   /* The iframe's viewport HEIGHT, which decides what a 100vh hero is worth.
@@ -2703,6 +2703,7 @@ MLang.init(window.I18N_HOME_RU);
     var sw = srcWidth(frame);
     fr.style.setProperty('--srcw', sw + 'px');
     fr.style.setProperty('--srch', srcHeight(frame) + 'px');
+    if(frame.dataset.vh) win.style.setProperty('--preview-ratio', sw + ' / ' + srcHeight(frame));
     var k = win.clientWidth / sw;
     fr.dataset.scale = k;
     fr.style.transform = 'scale(' + k + ') translateY(' + (-startOf(frame)) + 'px)';

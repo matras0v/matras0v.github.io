@@ -10,7 +10,10 @@
 .featured-heading h2 { font: 600 17px/1.2 var(--f-body); text-transform: none; letter-spacing: 0; }
 .featured-tab { font-size: clamp(12px,1.4vw,20px); }
 .feature-visual { border: 0; border-radius: 4px; background: transparent; box-shadow: none; }
-.feature-visual img { object-fit: cover; }
+/* Site captures retain their photographed aspect ratio at every width. */
+.feature-visual picture, .project-art { aspect-ratio: auto; }
+.feature-visual img, .project-art img { aspect-ratio: auto; object-fit: contain; }
+.sheet .frame[data-vh] .window { aspect-ratio: var(--preview-ratio, 16 / 10); }
 .feature-meta { min-height: 0; gap: 20px; }
 .feature-market { color: var(--paper-2); font-size: 13px; }
 .featured .feature-status {
@@ -55,10 +58,9 @@
 #work .project-art, #additional picture, .sheet .window { overflow:hidden; border-radius: 3px; }
 #work .editorial-inset { width: 100%; height: auto; display: block; }
 #work .snow-estimate {
-  position: absolute; right: 3%; bottom: -12px; width: min(41%,470px); border-radius: 5px;
-  box-shadow: 0 18px 34px #060609b5; border: 1px solid #ffffff36;
+  width: min(100%, 740px); margin: clamp(10px, 2vw, 22px) 0 0 auto; border-radius: 5px;
+  border: 1px solid #ffffff36;
 }
-#work .s-01 .sel-media { margin-bottom: 12px; }
 #work .snow-estimate img { width:100%; height:auto; }
 html[lang="ru"] #contact h2 { max-width:16ch; }
 #work .catalog-view { margin-top: 10px; border-radius: 3px; }
@@ -129,20 +131,17 @@ html[lang="ru"] #contact h2 { max-width:16ch; }
   #work > .s-01 .sel-head { display:grid; grid-template-columns:minmax(0,.83fr) minmax(0,1fr); gap:8px 28px; align-items:end; }
   #work > .s-01 .sel-head .sel-name { grid-row:span 2; margin:0; }
   #work > .s-01 .sel-head .sel-links { margin:0; }
-  #work > .s-01 .project-art, #work > .s-01 .project-art img { aspect-ratio: 1.98; object-fit:cover; object-position: center top; }
   #work > .s-sm { grid-template-columns:minmax(0,1.45fr) minmax(0,.75fr); }
   #work > .s-sm .sel-head, #additional > .s-03 .sel-head { grid-column:2; grid-row:1; }
   #work > .s-sm .sel-media, #additional > .s-03 .sel-media { grid-column:1; grid-row:1; }
   #work > .s-pt { grid-template-columns:minmax(0,.78fr) minmax(0,1.45fr); }
   #work > .s-pt .sel-media .frame { display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr); align-items:end; gap:10px; }
-  #work > .s-pt .project-art, #work > .s-pt .project-art img { aspect-ratio: 1.25; object-fit:cover; object-position:67% center; }
-  #work > .s-sm .catalog-view { width:58%; margin:-12% 0 0 43%; position:relative; box-shadow:0 12px 25px #0005; }
+  #work > .s-sm .catalog-view { width:58%; margin:14px 0 0 auto; position:relative; box-shadow:0 12px 25px #0005; }
   #additional > .s-02 { grid-template-columns:minmax(0,.7fr) minmax(0,1.4fr); }
   #additional > .s-03 { grid-template-columns:minmax(0,1.15fr) minmax(0,.8fr); max-width:96%; }
   .sheet .cell:nth-child(5) { grid-template-areas:"media media" "name role"; }
 }
 @media (max-width:799px) {
-  #work .snow-estimate { width: min(50%,240px); right:2%; bottom:-10px; }
   #work .s-sm .catalog-view, #work .s-pt .catalog-view { width:min(77%,440px); margin-left:auto; }
   #contact .contact-in { gap:25px; }
   #contact h2 { max-width:14ch; }
