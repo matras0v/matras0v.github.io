@@ -22,7 +22,8 @@ body {isolation:isolate}
 .hero .hero-sub {font-size:clamp(17px,1.5vw,24px);color:var(--paper-2);max-width:39ch}
 .hero .featured {margin-top:clamp(44px,6vw,96px)}
 .featured .feature-visual {border-radius:0}
-.featured .feature-visual picture,.studio-art,.concept-print {display:block;width:100%;aspect-ratio:1600/880}
+.featured .feature-visual picture,.studio-art,.concept-print {display:block;width:100%}
+.featured .feature-visual picture {aspect-ratio:2400/1373}
 .featured .feature-visual img,.studio-art img,.concept-print img {display:block;width:100%;height:auto;transform:none;will-change:auto}
 .feature-slide {transform:none;transition:opacity .7s ease,visibility .7s}
 .featured .feature-status {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
@@ -67,17 +68,23 @@ body {isolation:isolate}
  #additional>.s-03 {grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr)}
 }
 @media(max-width:759px){
- .featured .feature-visual picture,.studio-art,.concept-print {aspect-ratio:800/860}
+ .featured .feature-visual picture,.direction-card .direction-cover {aspect-ratio:430/790}
  .hero .hero-note,.hero .hero-meta {font-size:13px}
  #work>.select .sel-head {display:block}
  #work>.select .sel-head .sel-role,#additional .sel-role {margin-top:10px}
  #contact .chan {gap:10px}
 }
 @media(prefers-reduced-motion:reduce){.feature-slide,.sheet .concept-print{transition:none}}
-.featured .feature-visual picture {aspect-ratio:1600/695}
-@media(max-width:759px){.featured .feature-visual picture {aspect-ratio:800/700}}
 
-/* The references use full screenshots, with the original package selector on top. */
-.direction-card .direction-cover {aspect-ratio:1440/930}
+.direction-card .direction-cover {aspect-ratio:2400/1373;box-shadow:none}
+.direction-card .direction-demo {
+ position:static; width:fit-content; max-width:100%; margin-top:1rem;
+ padding:0; border-radius:0; color:var(--paper-2); background:none; box-shadow:none;
+}
+.direction-card .direction-demo > small {color:var(--paper-2)}
+.direction-card .direction-demo button {color:var(--paper-2)}
+.direction-card .direction-demo button[aria-pressed="true"] {color:var(--paper)}
 .direction-card .direction-cover img {object-fit:contain;object-position:center}
 .direction-card .direction-cover-studio::after {display:none}
+
+@media (max-width:759px) { .direction-card .direction-cover {aspect-ratio:430/790} }
