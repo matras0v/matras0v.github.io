@@ -55,7 +55,46 @@ body {isolation:isolate}
 #about .about-lead {max-width:none;font:500 clamp(44px,8vw,146px)/1.07 var(--f-display);letter-spacing:-.067em}
 #about .about-grid {border-top:1px solid #ffffff35;padding-top:clamp(22px,3vw,45px);align-items:start}
 #about .about-grid p {max-width:55ch}
-#contact .contact-rail {border:0;border-radius:0;padding:0;background:transparent}
+/* The shared WebGL surface is already behind these links. */
+#contact .contact-rail,
+#contact .author-contacts {
+  min-width: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+#contact .author-contacts > a:not([data-channel="whatsapp"]):hover {
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+
+@media (min-width:1000px) {
+  .hero .hero-note {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hero .hero-note .author-contacts {
+    justify-self: end;
+    width: max-content;
+    max-width: none;
+    flex-wrap: nowrap;
+    gap: clamp(.1rem, .45vw, .4rem);
+  }
+  .hero .hero-note .author-contacts > a {
+    flex: none;
+    padding-inline: .33rem;
+    white-space: nowrap;
+  }
+}
+@media (max-width:999px) {
+  .hero .hero-note .author-contacts {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+  }
+}
 #contact .contact-in {align-items:start}
 #contact .chan {min-height:62px;gap:16px;border-color:#ffffff30;font-size:clamp(17px,1.5vw,24px);color:var(--paper)}
 #contact .chan-h {color:var(--paper-2);font-size:clamp(12px,1vw,17px)}

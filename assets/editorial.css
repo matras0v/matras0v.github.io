@@ -110,8 +110,6 @@ html[lang="ru"] #contact h2 { max-width:16ch; }
 #contact .obj-wrap { opacity:.12; filter:grayscale(1); }
 #contact .contact-in { align-items:center; }
 #contact h2 { font-size:clamp(43px,5.7vw,91px); line-height:.97; text-wrap:balance; max-width:13ch; }
-#contact .contact-rail { background:#212220; padding:clamp(17px,3vw,42px); border:1px solid #ffffff21; border-radius:4px; box-shadow:none; }
-#contact .contact-rail::before { display:none; }
 #contact .contact-note,#contact .rail-cap { font-family: var(--f-body); text-transform:none; letter-spacing:0; font-size:13px; }
 #contact .contact-note { color:var(--paper-2); }
 #contact .chan { min-height:44px; }

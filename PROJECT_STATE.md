@@ -129,3 +129,8 @@ Actual checkout: /Users/vadimivancenko/Desktop/сайты/portfolio (chat cwd is
 - Baseline restore tag before-contact-and-comparison points to 5ce3c73. Captured fresh actual heroes for Snowzan, ShineMate and Pravilnye Tekhnologii on desktop and phone after font and image loading. Featured, Selected and case openers share them.
 - Snowzan has side-by-side genuine desktop screenshots, a mobile stack, accessible full-screen inspection and a live site link. The original Google Sites capture is used without retouching.
 - Shared contact styles and icon sprite use the same accessible five-link order across all 14 author-facing pages, preserving existing recipient addresses and WhatsApp drafts. Local Chromium and mobile WebKit passed EN/RU, URL and order checks, modal focus and responsive layouts. Original marketing files and WebGL code matched the baseline byte for byte.
+- Published e220ac9 via GitHub Pages run 49304397625. The public homepage, contact component and hero files match the commit. Verified public #work, all 14 author-facing pages in Chromium and mobile WebKit, both locales, all link destinations and the Snowzan comparison. The matrasov-comparison archive contains 52 screenshots from production.
+
+## Background and contact polish
+- Removed the contact rail's glass filter and pointer-light overlay. The shared canvas shows continuously behind the links, and WhatsApp retains its light button. Removed duplicate footer contacts from the homepage and four concepts.
+- The hero contact row stays on one line at 1280, 1440, 1536 and 1920 px, and stacks into a compact grid on phones. Increased the existing cool WebGL highlights across the hero and middle by about 30% and narrowed the closing glow.
