@@ -60,12 +60,7 @@
   display:block;width:100%;height:auto;
 }
 .stage .old{position:absolute;inset:0;width:var(--split,50%);overflow:hidden;background:#fff;}
-.stage .old::after{
-  /* the old page was flat and lit like an office document; holding it a
-     half-stop cooler makes the difference legible rather than asserted */
-  content:"";position:absolute;inset:0;pointer-events:none;
-  background:linear-gradient(90deg, rgba(8,8,10,.14), rgba(8,8,10,0) 24%);
-}
+
 .stage .old img{position:absolute;top:0;left:0;width:var(--stageW,1000px);height:100%;object-fit:contain;object-position:top;max-width:none;}
 
 .handle{
@@ -179,7 +174,8 @@
 </style>
 <script src="../../assets/locale-boot.js"></script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/project-visuals.css?v=20261211"></head>
+<link rel="stylesheet" href="../../assets/project-visuals.css?v=20261211"><style>.fb-contact{white-space:nowrap}.fb-contact svg{display:inline-block;vertical-align:-.14em;margin-inline-end:.28em;flex:none}</style>
+</head>
 
 <body>
 <div class="atmos" aria-hidden="true"></div>
@@ -234,7 +230,7 @@
   </div>
 </section>
 
-<section class="capture-opening wrap"><picture class="capture-art "><source media="(max-width:759px)" srcset="../../assets/captures/clean-snowzan-home-mobile.webp"><img src="../../assets/captures/clean-snowzan-home.webp" alt="Current Snowzan homepage: Mercedes, headline, estimate and trust indicators" loading="lazy"></picture><p class="capture-label" data-i18n="capture-original">Current production website · original English interface</p></section><!-- ======================================================== comparison -- -->
+<section class="capture-opening wrap"><picture class="capture-art "><source media="(max-width:759px)" srcset="../../assets/showcases/snowzan-case-small.webp" width="900" height="968"><img src="../../assets/showcases/snowzan-case.webp" alt="Current Snowzan homepage: Mercedes, headline, estimate and trust indicators" loading="lazy"></picture><p class="capture-label" data-i18n="capture-original">Current production website · original English interface</p></section><!-- ======================================================== comparison -- -->
 <section class="band band-deep" id="before-after">
   <div class="wrap">
     <div class="band-head split">
@@ -261,11 +257,10 @@
 
         <div class="eframe-win">
           <div class="stage" id="stage">
-            <img class="after-image" src="../../assets/captures/clean-snowzan-home.webp" alt="Snowzan’s current website" width="1680" height="1097" loading="lazy">
+            <img class="after-image" src="../../assets/showcases/snowzan-compare-after.webp" alt="Snowzan’s current website" width="1600" height="928" loading="lazy">
             <div class="old">
               <picture>
-                <source type="image/avif" srcset="img/gs-home-800.avif 800w, img/gs-home-1600.avif 1600w" sizes="100vw">
-                <img id="oldImg" src="img/gs-home-1600.jpg" width="1600" height="854" alt="The previous Snowzan website: a Google Sites page with a large photo and a Get a Free Quote button.">
+                <img id="oldImg" src="../../assets/showcases/snowzan-compare-before.webp" width="1600" height="928" alt="The previous Snowzan website: a Google Sites page with a large photo and a Get a Free Quote button.">
               </picture>
             </div>
             <span class="stage-tag l" data-i18n="tag-before">Before</span>
@@ -282,17 +277,16 @@
             <figure>
               <div class="shot">
                 <picture>
-                  <source type="image/avif" srcset="img/gs-home-800.avif 800w, img/gs-home-1600.avif 1600w" sizes="100vw">
-                  <img src="img/gs-home-800.jpg" width="800" height="427" loading="lazy" alt="The previous Snowzan website: a Google Sites page with a large photo and a Get a Free Quote button.">
+                  <img src="../../assets/showcases/snowzan-compare-before.webp" width="1600" height="928" loading="lazy" alt="The previous Snowzan website: a Google Sites page with a large photo and a Get a Free Quote button.">
                 </picture>
               </div>
               <figcaption><i aria-hidden="true"></i><span data-i18n="tag-before">Before</span><span data-i18n="figcap-before-sub">Google Sites</span></figcaption>
             </figure>
             <figure>
-              <div class="shot tall">
-                <img src="../../assets/captures/clean-snowzan-home-mobile.webp" alt="Snowzan’s current website on a phone" loading="lazy">
+              <div class="shot">
+                <img src="../../assets/showcases/snowzan-compare-after.webp" alt="Snowzan’s current website" width="1600" height="928" loading="lazy">
               </div>
-              <figcaption><i aria-hidden="true"></i><span data-i18n="tag-after">After</span><span data-i18n="figcap-after-sub">Live &middot; phone layout</span></figcaption>
+              <figcaption><i aria-hidden="true"></i><span data-i18n="tag-after">After</span><span data-i18n="figcap-after-sub">Live &middot; desktop layout</span></figcaption>
             </figure>
           </div>
         </div>
@@ -441,6 +435,7 @@
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.2"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>
           <span data-i18n="chan-instagram">Instagram</span> <span class="chan-h">@matras0v</span>
         </a>
+        <a class="chan fb-contact" href="https://www.facebook.com/profile.php?id=61593453897934" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 22v-9h3l.5-3H14V8c0-1 .4-2 2-2h1.7V3.2L15.4 3C12.2 3 10 5 10 8v2H7v3h3v9z"/></svg><span>Facebook</span></a>
         <a class="chan" href="mailto:mskvvmskvv@gmail.com?subject=Website%20for%20my%20business">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.4"/><path d="m3 6.8 9 6 9-6"/></svg>
           <span data-i18n="chan-email">Email</span> <span class="chan-h">mskvvmskvv@gmail.com</span>
@@ -493,7 +488,7 @@ window.I18N_SNOWZAN_RU = {
   "tag-before": "До",
   "tag-after": "После",
   "figcap-before-sub": "Google Sites",
-  "figcap-after-sub": "Живой сайт &middot; мобильная версия",
+  "figcap-after-sub": "Действующий сайт · версия для компьютера",
   "handle-aria": "Сравнить старый и новый сайт",
 
   "dec-eyebrow": "Как это построено",

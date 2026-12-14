@@ -76,3 +76,8 @@ body {isolation:isolate}
 @media(prefers-reduced-motion:reduce){.feature-slide,.sheet .concept-print{transition:none}}
 .featured .feature-visual picture {aspect-ratio:1600/695}
 @media(max-width:759px){.featured .feature-visual picture {aspect-ratio:800/700}}
+
+/* The references use full screenshots, with the original package selector on top. */
+.direction-card .direction-cover {aspect-ratio:1440/930}
+.direction-card .direction-cover img {object-fit:contain;object-position:center}
+.direction-card .direction-cover-studio::after {display:none}
