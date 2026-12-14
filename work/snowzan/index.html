@@ -22,116 +22,67 @@
 <script>document.documentElement.classList.add('js');</script>
 
 <style>
-/* -------------------------------------------------------- this case only --
-   Everything shared with the other two case studies lives in case.css. What
-   is left here is the one thing this page has that they do not: a before and
-   after you drag through.                                                  */
-
-/* The comparison is the proof, so it gets the room's full attention: a legend
-   above it saying what the two halves are, and a stage that fills the mount. */
-.legend{
-  display:flex;flex-wrap:wrap;align-items:center;gap:10px var(--s3);
-  margin-bottom:var(--s3);
+/* Equal-size, uncropped comparison of the two desktop sites. */
+.snowzan-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 48px);
+  position: relative;
 }
-.legend b{
-  display:inline-flex;align-items:center;gap:9px;
-  font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;
-  font-weight:400;color:var(--ink-2);
-  border:1px solid var(--line);border-radius:999px;padding:7px 13px;
+.snowzan-comparison::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 50%;
+  border-inline-start: 1px solid var(--line);
+  pointer-events: none;
 }
-.legend b i{width:6px;height:6px;border-radius:50%;flex:none;}
-.legend .was i{background:#6E6A62;}
-.legend .now i{
-  background:color-mix(in srgb, var(--lit) 90%, #EFEBE3);
-  box-shadow:0 0 0 3px color-mix(in srgb, var(--lit) 22%, transparent);
+.snowzan-comparison figure { margin: 0; min-width: 0; }
+.snowzan-comparison figcaption {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .35rem 1rem;
+  margin-bottom: .8rem;
 }
-.legend .hint{
-  margin-left:auto;color:var(--ink-3);
-  font-family:var(--f-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;
-  display:inline-flex;align-items:center;gap:8px;
+.snowzan-comparison figcaption strong {
+  font: 600 .9rem var(--f-mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
 }
-@media (max-width:640px){ .legend .hint{margin-left:0;} }
-
-.stage{
-  position:relative;overflow:hidden;border-radius:7px;background:#0A0A0C;
-  cursor:ew-resize;box-shadow:inset 0 0 0 1px rgba(0,0,0,.55);
+.snowzan-comparison figcaption span { font-size: .85rem; color: var(--ink-2); }
+.snowzan-comparison .comparison-image {
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  overflow: hidden;
+  cursor: zoom-in;
 }
-.stage .after-image{
-  display:block;width:100%;height:auto;
+.snowzan-comparison img { display: block; width: 100%; height: auto; }
+.snowzan-comparison .comparison-live { display: inline-flex; margin-top: 1rem; }
+.snowzan-image-viewer {
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: clamp(12px, 3vw, 36px);
+  border: 0;
+  background: #101013;
+  color: #efebe3;
 }
-.stage .old{position:absolute;inset:0;width:var(--split,50%);overflow:hidden;background:#fff;}
-
-.stage .old img{position:absolute;top:0;left:0;width:var(--stageW,1000px);height:100%;object-fit:contain;object-position:top;max-width:none;}
-
-.handle{
-  position:absolute;top:0;bottom:0;left:var(--split,50%);
-  width:52px;margin-left:-26px;
-  display:grid;place-items:center;
-  cursor:ew-resize;touch-action:none;
-}
-.handle::before{
-  content:"";position:absolute;top:0;bottom:0;left:25px;width:2px;
-  background:linear-gradient(180deg,
-    rgba(239,235,227,.55), rgba(239,235,227,.95) 22%,
-    rgba(239,235,227,.95) 78%, rgba(239,235,227,.55));
-  box-shadow:0 0 18px 2px rgba(0,0,0,.55);
-}
-.handle i{
-  position:relative;
-  width:44px;height:44px;border-radius:50%;
-  background:var(--ink);color:var(--paper);
-  display:grid;place-items:center;
-  box-shadow:0 2px 14px rgba(0,0,0,.55), 0 0 0 1px rgba(0,0,0,.35);
-  transition:transform .2s var(--ease-out);
-}
-.handle:hover i{transform:scale(1.07);}
-.handle:active i{transform:scale(.95);}
-.handle:focus-visible i{outline:2px solid var(--ink);outline-offset:4px;}
-
-.stage-tag{
-  position:absolute;bottom:12px;
-  font-family:var(--f-mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;
-  background:rgba(8,8,10,.78);color:#EFEBE3;
-  padding:6px 10px;border-radius:999px;
-  box-shadow:0 0 0 1px rgba(255,255,255,.10);
-  pointer-events:none;
-}
-.stage-tag.l{left:12px;}
-.stage-tag.r{right:12px;}
-
-/* Below 760px a shrunken desktop comparison is unreadable, so the two states
-   stack instead — and the "after" shows the phone layout, which is the one
-   that actually matters for a business like this. */
-.stack{display:grid;gap:var(--s4);}
-.stack figure{margin:0;}
-.stack .shot{
-  position:relative;overflow:hidden;border-radius:7px;background:#fff;
-  box-shadow:inset 0 0 0 1px rgba(0,0,0,.4);
-}
-.stack .shot img{width:100%;height:auto;}
-.stack figcaption{
-  display:flex;align-items:center;gap:9px;margin-top:11px;
-  color:var(--ink-3);font-family:var(--f-mono);font-size:9.5px;
-  letter-spacing:.14em;text-transform:uppercase;
-}
-.stack figcaption i{width:6px;height:6px;border-radius:50%;flex:none;background:#6E6A62;}
-.stack figure:last-child figcaption i{
-  background:color-mix(in srgb, var(--lit) 90%, #EFEBE3);
-  box-shadow:0 0 0 3px color-mix(in srgb, var(--lit) 22%, transparent);
-}
-.stack figcaption span:last-child{margin-left:auto;opacity:.7;}
-@media (min-width:760px){ .stack{display:none;} }
-@media (max-width:759px){
-  .stage{display:none;}
-  .legend .hint{display:none;}
-  /* stacked, the two states are two plates inside one mount rather than one
-     window — so the mount's own padding becomes the margin around them and
-     the captions stop running into the frame edge */
-  /* :not(.live-window) — this used to also match the "The current website"
-     live embed further down the page, which shares the eframe-win class but
-     must stay a clipped window at every width, not become an unbounded
-     mount the way the before/after comparison plates do. */
-  .eframe-win:not(.live-window){background:transparent;box-shadow:none;border-radius:0;overflow:visible;}
+.snowzan-image-viewer[open] { display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 1rem; }
+.snowzan-image-viewer form { justify-self: end; }
+.snowzan-image-viewer img { width: 100%; height: 100%; object-fit: contain; }
+body:has(.snowzan-image-viewer[open]) { overflow: hidden; }
+@media (max-width: 759px) {
+  .snowzan-comparison { grid-template-columns: minmax(0, 1fr); }
+  .snowzan-comparison::before { display: none; }
+  .snowzan-comparison figure + figure { padding-top: 1rem; border-top: 1px solid var(--line); }
 }
 
 /* his driveways, four of them, as a strip rather than four loose squares */
@@ -174,7 +125,7 @@
 </style>
 <script src="../../assets/locale-boot.js"></script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/project-visuals.css?v=20261211"><style>.fb-contact{white-space:nowrap}.fb-contact svg{display:inline-block;vertical-align:-.14em;margin-inline-end:.28em;flex:none}</style>
+<link rel="stylesheet" href="../../assets/project-visuals.css?v=20261211"><link rel="stylesheet" href="../../assets/author-contacts.css">
 </head>
 
 <body>
@@ -230,7 +181,7 @@
   </div>
 </section>
 
-<section class="capture-opening wrap"><picture class="capture-art "><source media="(max-width:759px)" srcset="../../assets/frames/snowzan-feature-small.webp" width="753" height="1383"><img src="../../assets/frames/snowzan-feature.webp" alt="Current Snowzan homepage: Mercedes, headline, estimate and trust indicators" loading="lazy"></picture><p class="capture-label" data-i18n="capture-original">Current production website · original English interface</p></section><!-- ======================================================== comparison -- -->
+<section class="capture-opening wrap"><picture class="capture-art "><source media="(max-width:759px)" srcset="../../assets/frames/snowzan-feature-small.webp?v=home-20261214" width="753" height="1715"><img src="../../assets/frames/snowzan-feature.webp?v=home-20261214" alt="Current Snowzan homepage: Mercedes, headline, estimate and trust indicators" loading="lazy" width="2400" height="1567"></picture><p class="capture-label" data-i18n="capture-original">Current production website · original English interface</p></section><!-- ======================================================== comparison -- -->
 <section class="band band-deep" id="before-after">
   <div class="wrap">
     <div class="band-head split">
@@ -238,60 +189,28 @@
         <span class="eyebrow" data-i18n="ba-eyebrow">The proof</span>
         <h2 data-i18n="ba-h2">Before and after</h2>
       </div>
-      <p data-i18n="ba-p">The left side is the site the business actually had: a Google Sites page whose only
-         answer to &ldquo;how much?&rdquo; was a phone call. The right side shows the current design —
-         it is a current capture of the production site. Drag the handle across.</p>
+      <p data-i18n="ba-p">The original Google Sites page and the current Snowzan website are shown at the same scale. Select either screenshot to enlarge it.</p>
     </div>
 
-    <div class="rv-depth">
-      <p class="legend">
-        <b class="was"><i aria-hidden="true"></i> <span data-i18n="legend-before">Before &middot; Google Sites</span></b>
-        <b class="now"><i aria-hidden="true"></i> <span data-i18n="legend-after">After &middot; live site</span></b>
-        <span class="hint">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/></svg>
-          <span data-i18n="legend-hint">Drag, or use the arrow keys</span>
-        </span>
-      </p>
-
-      <div class="eframe" id="cmp">
-
-        <div class="eframe-win">
-          <div class="stage" id="stage">
-            <img class="after-image" src="../../assets/showcases/snowzan-compare-after.webp" alt="Snowzan’s current website" width="1600" height="928" loading="lazy">
-            <div class="old">
-              <picture>
-                <img id="oldImg" src="../../assets/showcases/snowzan-compare-before.webp" width="1600" height="928" alt="The previous Snowzan website: a Google Sites page with a large photo and a Get a Free Quote button.">
-              </picture>
-            </div>
-            <span class="stage-tag l" data-i18n="tag-before">Before</span>
-            <span class="stage-tag r" data-i18n="tag-after">After</span>
-            <div class="handle" id="handle" role="slider" tabindex="0"
-                 aria-label="Compare the old and new site" data-i18n-attr="aria-label:handle-aria" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
-              <i aria-hidden="true">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/></svg>
-              </i>
-            </div>
-          </div>
-
-          <div class="stack">
-            <figure>
-              <div class="shot">
-                <picture>
-                  <img src="../../assets/showcases/snowzan-compare-before.webp" width="1600" height="928" loading="lazy" alt="The previous Snowzan website: a Google Sites page with a large photo and a Get a Free Quote button.">
-                </picture>
-              </div>
-              <figcaption><i aria-hidden="true"></i><span data-i18n="tag-before">Before</span><span data-i18n="figcap-before-sub">Google Sites</span></figcaption>
-            </figure>
-            <figure>
-              <div class="shot">
-                <img src="../../assets/showcases/snowzan-compare-after.webp" alt="Snowzan’s current website" width="1600" height="928" loading="lazy">
-              </div>
-              <figcaption><i aria-hidden="true"></i><span data-i18n="tag-after">After</span><span data-i18n="figcap-after-sub">Live &middot; desktop layout</span></figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
+    <div class="snowzan-comparison rv-depth">
+      <figure>
+        <figcaption><strong data-i18n="tag-before">Before</strong><span>Google Sites</span></figcaption>
+        <a class="comparison-image" href="img/gs-home-1600.jpg" aria-label="Enlarge the original Snowzan website" data-i18n-attr="aria-label:zoom-before">
+          <img src="../../assets/frames/snowzan-comparison-before.webp" width="1600" height="1044" alt="The original Snowzan website on Google Sites" loading="lazy">
+        </a>
+      </figure>
+      <figure>
+        <figcaption><strong data-i18n="tag-after">After</strong><span data-i18n="ba-live-caption">Current website</span></figcaption>
+        <a class="comparison-image" href="../../assets/frames/snowzan-feature.webp?v=home-20261214" aria-label="Enlarge the current Snowzan website" data-i18n-attr="aria-label:zoom-after">
+          <img src="../../assets/frames/snowzan-comparison-after.webp" width="1600" height="1044" alt="The redesigned Snowzan homepage" loading="lazy">
+        </a>
+        <a class="btn btn-ghost comparison-live" href="https://snowzan.com" target="_blank" rel="noopener"><span data-i18n="visit-live-website">Visit live website</span> <span aria-hidden="true">↗</span></a>
+      </figure>
     </div>
+    <dialog class="snowzan-image-viewer" aria-label="Snowzan screenshot" data-i18n-attr="aria-label:zoom-dialog">
+      <form method="dialog"><button class="btn btn-lg btn-ghost" autofocus data-i18n="zoom-close">Close</button></form>
+      <img alt="">
+    </dialog>
   </div>
 </section>
 
@@ -424,23 +343,13 @@
       <p data-i18n="next-p">If the phone ringing is your whole job, this is the kind of site that does it. Tell me what you do and where you are.</p>
     </div>
     <div class="next-contact rv">
-      <a class="btn btn-lg btn-key" href="https://wa.me/79184134820?text=Hi%20Vadim%20%E2%80%94%20I%20saw%20the%20Snowzan%20case%20and%20I%27d%20like%20something%20similar." target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.8h-.02a9.8 9.8 0 0 1-4.99-1.37l-.36-.21-3.71.97 1-3.62-.24-.37a9.8 9.8 0 0 1-1.5-5.23c0-5.4 4.4-9.8 9.82-9.8a9.75 9.75 0 0 1 6.93 2.88 9.72 9.72 0 0 1 2.87 6.93c0 5.4-4.4 9.8-9.8 9.8M20.5 3.5A11.75 11.75 0 0 0 12.05 0C5.54 0 .25 5.29.24 11.79c0 2.08.55 4.1 1.58 5.9L.14 24l6.45-1.69a11.8 11.8 0 0 0 5.46 1.34h.01c6.5 0 11.79-5.29 11.8-11.79 0-3.15-1.23-6.11-3.46-8.34"/></svg> <span data-i18n="cta-message-wa">Message on WhatsApp</span> <span class="arrow">&#8599;</span></a>
-      <p class="rail-cap mono" data-i18n="rail-cap">Or pick a channel</p>
-      <div class="channels">
-        <a class="chan" href="https://t.me/matras0v" target="_blank" rel="noopener">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.94 24a12 12 0 1 0 0-24 12 12 0 0 0 0 24M5.49 11.73l11.57-4.46c.54-.2 1.01.13.84.94l-1.97 9.28c-.15.66-.54.82-1.09.51l-3-2.21-1.45 1.39c-.16.16-.3.3-.61.3l.21-3.06 5.58-5.04c.24-.21-.05-.33-.37-.12l-6.9 4.34-2.97-.93c-.65-.2-.66-.64.13-.94"/></svg>
-          <span data-i18n="chan-telegram">Telegram</span> <span class="chan-h">@matras0v</span>
-        </a>
-        <a class="chan" href="https://instagram.com/matras0v" target="_blank" rel="noopener">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.2"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>
-          <span data-i18n="chan-instagram">Instagram</span> <span class="chan-h">@matras0v</span>
-        </a>
-        <a class="chan fb-contact" href="https://www.facebook.com/profile.php?id=61593453897934" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 22v-9h3l.5-3H14V8c0-1 .4-2 2-2h1.7V3.2L15.4 3C12.2 3 10 5 10 8v2H7v3h3v9z"/></svg><span>Facebook</span></a>
-        <a class="chan" href="mailto:mskvvmskvv@gmail.com?subject=Website%20for%20my%20business">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.4"/><path d="m3 6.8 9 6 9-6"/></svg>
-          <span data-i18n="chan-email">Email</span> <span class="chan-h">mskvvmskvv@gmail.com</span>
-        </a>
-      </div>
+      <div class="author-contacts">
+<a href="https://wa.me/79184134820?text=Hi%20Vadim%20%E2%80%94%20I%20saw%20the%20Snowzan%20case%20and%20I%27d%20like%20something%20similar." target="_blank" rel="noopener" data-channel="whatsapp"><svg width="18" height="18" aria-hidden="true"><use href="../../assets/contact-icons.svg#whatsapp"></use></svg><span data-i18n="cta-message-wa">Message on WhatsApp</span></a>
+<a href="https://www.facebook.com/profile.php?id=61593453897934" target="_blank" rel="noopener" data-channel="facebook"><svg width="18" height="18" aria-hidden="true"><use href="../../assets/contact-icons.svg#facebook"></use></svg><span>Facebook</span></a>
+<a href="https://instagram.com/matras0v" target="_blank" rel="noopener" data-channel="instagram"><svg width="18" height="18" aria-hidden="true"><use href="../../assets/contact-icons.svg#instagram"></use></svg><span data-i18n="chan-instagram">Instagram</span></a>
+<a href="https://t.me/matras0v" target="_blank" rel="noopener" data-channel="telegram"><svg width="18" height="18" aria-hidden="true"><use href="../../assets/contact-icons.svg#telegram"></use></svg><span data-i18n="chan-telegram">Telegram</span></a>
+<a href="mailto:mskvvmskvv@gmail.com?subject=Website%20for%20my%20business" data-channel="email"><svg width="18" height="18" aria-hidden="true"><use href="../../assets/contact-icons.svg#email"></use></svg><span data-i18n="chan-email">Email</span></a>
+</div>
       <p class="more-link"><a class="tlink" href="../pravilnye-tekhnologii/"><span data-i18n="pt-name">Pravilnye Tekhnologii</span> ↗</a></p><p class="more-link"><a class="tlink" href="../../#work" data-i18n="more-link">See the other work</a></p>
     </div>
   </div>
@@ -480,16 +389,16 @@ window.I18N_SNOWZAN_RU = {
 
   "ba-eyebrow": "Доказательство",
   "ba-h2": "До и после",
-  "ba-p": "Слева — сайт, который бизнес имел на самом деле: страница на Google Sites, чей единственный ответ на &laquo;сколько это стоит?&raquo; был телефонный звонок. Справа — актуальный снимок рабочего сайта. Потяните за ручку.",
-  "legend-before": "До &middot; Google Sites",
-  "legend-after": "После &middot; живой сайт",
-  "legend-hint": "Перетащите или используйте стрелки",
   "plate-running": "snowzan.com &middot; актуальный снимок",
+  "ba-p": "Исходная страница на Google Sites и действующий сайт Snowzan показаны в одном масштабе. Нажмите на любой снимок, чтобы увеличить его.",
+  "ba-live-caption": "Действующий сайт",
+  "visit-live-website": "Открыть сайт Snowzan",
+  "zoom-before": "Увеличить снимок старого сайта Snowzan",
+  "zoom-after": "Увеличить снимок нового сайта Snowzan",
+  "zoom-dialog": "Снимок сайта Snowzan",
+  "zoom-close": "Закрыть",
   "tag-before": "До",
   "tag-after": "После",
-  "figcap-before-sub": "Google Sites",
-  "figcap-after-sub": "Действующий сайт · версия для компьютера",
-  "handle-aria": "Сравнить старый и новый сайт",
 
   "dec-eyebrow": "Как это построено",
   "dec-h2": "Четыре решения",
@@ -540,54 +449,22 @@ window.I18N_SNOWZAN_RU = {
   "foot-coded": "Написан вручную"
 };
 MLang.init(window.I18N_SNOWZAN_RU);
-(function(){
-  /* The year, the reveals and the control lighting are shared — case.js. */
-
-  var stage = document.getElementById('stage');
-  var handle = document.getElementById('handle');
-  var oldImg = document.getElementById('oldImg');
-  var cmp = document.getElementById('cmp');
-  var split = 50;
-
-  function sizeStage(){
-    oldImg.style.setProperty('--stageW', stage.clientWidth + 'px');
-  }
-  function setSplit(pct){
-    split = Math.max(0, Math.min(100, pct));
-    cmp.style.setProperty('--split', split + '%');
-    handle.setAttribute('aria-valuenow', Math.round(split));
-  }
-  function fromEvent(e){
-    var r = stage.getBoundingClientRect();
-    setSplit(((e.clientX - r.left) / r.width) * 100);
-  }
-
-  var dragging = false;
-  stage.addEventListener('pointerdown', function(e){
-    dragging = true;
-    stage.setPointerCapture(e.pointerId);
-    fromEvent(e);
-  });
-  stage.addEventListener('pointermove', function(e){ if(dragging) fromEvent(e); });
-  ['pointerup','pointercancel'].forEach(function(t){
-    stage.addEventListener(t, function(e){
-      dragging = false;
-      if(stage.hasPointerCapture && stage.hasPointerCapture(e.pointerId)){
-        stage.releasePointerCapture(e.pointerId);
-      }
+const comparisonViewer = document.querySelector('.snowzan-image-viewer');
+if (typeof comparisonViewer.showModal === 'function') {
+  const fullImage = comparisonViewer.querySelector('img');
+  let opener;
+  comparisonViewer.addEventListener('close', () => opener?.focus({preventScroll: true}));
+  document.querySelectorAll('.comparison-image').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      opener = link;
+      fullImage.src = link.href;
+      fullImage.alt = link.getAttribute('aria-label');
+      comparisonViewer.showModal();
     });
   });
-  handle.addEventListener('keydown', function(e){
-    var step = e.shiftKey ? 10 : 3;
-    if(e.key === 'ArrowLeft'){ setSplit(split - step); e.preventDefault(); }
-    if(e.key === 'ArrowRight'){ setSplit(split + step); e.preventDefault(); }
-    if(e.key === 'Home'){ setSplit(0); e.preventDefault(); }
-    if(e.key === 'End'){ setSplit(100); e.preventDefault(); }
-  });
-
-  new ResizeObserver(sizeStage).observe(stage);
-  setSplit(50);
-})();
+}
 </script>
 <script src="../../assets/projects.js?v=20261211"></script><script src="../../assets/project-visuals.js?v=20261211"></script></body>
 </html>

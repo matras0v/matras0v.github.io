@@ -23,7 +23,7 @@ body {isolation:isolate}
 .hero .featured {margin-top:clamp(44px,6vw,96px)}
 .featured .feature-visual {border-radius:0}
 .featured .feature-visual picture,.studio-art,.concept-print {display:block;width:100%}
-.featured .feature-visual picture {aspect-ratio:2400/1373}
+.featured .feature-visual picture {aspect-ratio:1440/940}
 .featured .feature-visual img,.studio-art img,.concept-print img {display:block;width:100%;height:auto;transform:none;will-change:auto}
 .feature-slide {transform:none;transition:opacity .7s ease,visibility .7s}
 .featured .feature-status {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
@@ -68,7 +68,8 @@ body {isolation:isolate}
  #additional>.s-03 {grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr)}
 }
 @media(max-width:759px){
- .featured .feature-visual picture,.direction-card .direction-cover {aspect-ratio:430/790}
+ .featured .feature-visual picture {aspect-ratio:430/980}
+ #feature-panel-shinemate .feature-visual picture {aspect-ratio:430/863}
  .hero .hero-note,.hero .hero-meta {font-size:13px}
  #work>.select .sel-head {display:block}
  #work>.select .sel-head .sel-role,#additional .sel-role {margin-top:10px}

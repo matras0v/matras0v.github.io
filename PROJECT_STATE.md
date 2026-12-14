@@ -123,3 +123,9 @@ Actual checkout: /Users/vadimivancenko/Desktop/сайты/portfolio (chat cwd is
 ## Single-frame project covers · 2026-12-14
 - Baseline restore tag before-single-frame-20261214 points to 000a20e. Replaced the collages with responsive single screenshots of selected public site sections and existing concept pages in assets/frames. Case openers also use single frames. The Ferguson package selector lives alongside the description.
 - Restored the exact Performance Marketing images from 7058ad3 on the homepage and marketing page: koch-detailing-campaign.webp and scene-ex620.webp. The existing WebGL shader and animation logic remain byte-identical.
+- Published 5ce3c73 through GitHub Pages run 49299311257. The 32 WebP frames, original marketing images and updated delivery files matched production byte for byte. Verified live #work and project routing, EN/RU, desktop Chromium, mobile WebKit, tablet Chromium, 23 navigation targets, 22 downloads and 16 interaction checks. Public screenshots and the asset inventory are in matrasov-single-frames.
+
+## Current client heroes, Snowzan comparison and unified contacts · 2026-12-14
+- Baseline restore tag before-contact-and-comparison points to 5ce3c73. Captured fresh actual heroes for Snowzan, ShineMate and Pravilnye Tekhnologii on desktop and phone after font and image loading. Featured, Selected and case openers share them.
+- Snowzan has side-by-side genuine desktop screenshots, a mobile stack, accessible full-screen inspection and a live site link. The original Google Sites capture is used without retouching.
+- Shared contact styles and icon sprite use the same accessible five-link order across all 14 author-facing pages, preserving existing recipient addresses and WhatsApp drafts. Local Chromium and mobile WebKit passed EN/RU, URL and order checks, modal focus and responsive layouts. Original marketing files and WebGL code matched the baseline byte for byte.
