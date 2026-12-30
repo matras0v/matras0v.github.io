@@ -1726,6 +1726,27 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
   .sel-no,.cell-name{transition:none;}
   .grain{display:none;}
 }
+
+/* Original detailing website concepts — separate from commissioned client work. */
+.portfolio-concepts{padding-top:clamp(54px,7vw,106px);padding-bottom:clamp(56px,8vw,116px);scroll-margin-top:100px;border-top:1px solid var(--line);}
+.work-section-links{display:flex;flex-wrap:wrap;column-gap:24px}
+.portfolio-concepts .band-head{margin-bottom:clamp(24px,4vw,48px)}
+.portfolio-concepts .band-head h2{max-width:12ch;font-size:clamp(36px,5.5vw,79px)}
+.concept-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(15px,2.4vw,34px);}
+.portfolio-concept{min-width:0;display:flex;flex-direction:column;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:#121214;color:var(--paper);text-decoration:none;}
+.portfolio-concept:is(a):focus-visible{outline:2px solid var(--accent);outline-offset:4px;}
+.portfolio-concept:is(a):hover{border-color:var(--line-2);}
+.concept-cover{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:16/9;background:#080a0c;}
+.concept-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;}
+.concept-cover::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(0,0,0,.9),rgba(0,0,0,.6) 32%,rgba(0,0,0,.08) 74%),linear-gradient(0deg,rgba(0,0,0,.24),transparent 40%);}
+.concept-cover-title{position:absolute;z-index:1;left:6%;top:50%;transform:translateY(-50%);max-width:56%;font-family:var(--f-display);font-weight:800;font-size:clamp(18px,2.65vw,43px);line-height:.96;letter-spacing:-.03em;color:#fff;text-wrap:balance;}
+.concept-cover-title em{display:block;color:var(--accent);font-style:normal;}
+.concept-info{display:flex;flex:1;flex-direction:column;align-items:flex-start;gap:12px;padding:clamp(17px,2.1vw,28px);}
+.concept-info h3{margin:0;font:700 clamp(20px,2vw,29px)/1.07 var(--f-display);letter-spacing:-.025em;}
+.concept-info p{margin:0;color:var(--paper-2);font-size:clamp(14px,1.14vw,17px);line-height:1.55;}
+.concept-open{margin-top:auto;padding-top:5px;color:var(--paper);font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:10px;}
+.portfolio-concept:is(a):hover .concept-open{color:var(--accent);}
+@media(max-width:759px){.concept-gallery{grid-template-columns:minmax(0,1fr);}.portfolio-concepts .band-head h2{max-width:none;}.concept-cover-title{font-size:clamp(24px,6.1vw,42px);}.concept-info{gap:9px;}.portfolio-concept{border-radius:12px;}}
 </style>
 <link rel="stylesheet" href="assets/editorial.css?v=contact-glow">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -1830,7 +1851,10 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
 
     </h2>
     <p data-i18n="work-p">Three businesses, three different buying decisions. Explore the websites and the choices behind them.</p>
-    <a class="work-directions-link" href="#directions"><span data-i18n="dd-jump">Explore website design directions</span> <span aria-hidden="true">↓</span></a>
+    <div class="work-section-links">
+      <a class="work-directions-link" href="#concepts"><span data-i18n="concepts-jump">Explore my detailing concepts</span> <span aria-hidden="true">↓</span></a>
+      <a class="work-directions-link" href="#directions"><span data-i18n="dd-jump">Explore website design directions</span> <span aria-hidden="true">↓</span></a>
+    </div>
   </div>
 
   <!-- 01 Snowzan — the screen hangs at full width -->
@@ -1878,6 +1902,30 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
     </div>
     <div class="sel-media"><a class="frame" href="work/pravilnye-tekhnologii/" aria-label="Pravilnye Tekhnologii — case study" data-i18n-attr="aria-label:pt-case-label"><picture class="studio-art"><source media="(max-width:759px)" srcset="assets/frames/pt-feature-small.webp?v=home-20261214" width="753" height="1715"><img src="assets/frames/pt-feature.webp?v=home-20261214" loading="lazy" decoding="async" alt="" width="2400" height="1567"></picture></a></div>
   </article>
+</section>
+<section class="portfolio-concepts shell" id="concepts" aria-labelledby="concepts-title">
+  <header class="band-head">
+    <h2 id="concepts-title" data-i18n="concepts-title">Detailing website concepts</h2>
+    <p data-i18n="concepts-intro">Original interactive website concepts by MATRASOV, created to explore new design and booking experiences for detailing businesses.</p>
+  </header>
+  <div class="concept-gallery">
+    <a class="portfolio-concept" style="--accent:#b9f400" href="work/obsidian-detailing/">
+      <div class="concept-cover"><img src="work/obsidian-detailing/demo/media/showroom.webp" alt="" width="1774" height="887" loading="lazy" decoding="async"><div class="concept-cover-title" aria-hidden="true">OBSIDIAN <em>DETAILING.</em></div></div>
+      <div class="concept-info"><h3>Obsidian Detailing</h3><p data-i18n="concept-obsidian-detailing">Independent mobile detailing concept with a vehicle and service configurator, a price estimate and a booking preview.</p><span class="concept-open"><span data-i18n="concept-obsidian-open">Read the case study</span> <span aria-hidden="true">→</span></span></div>
+    </a>
+    <a class="portfolio-concept" style="--accent:#00c2ed" href="https://the-driveway-detailers.netlify.app/" target="_blank" rel="noopener noreferrer">
+      <div class="concept-cover"><img src="assets/concepts/driveway-detailers.webp" alt="Black BMW M4 with blue studio lighting" width="1860" height="846" data-i18n-attr="alt:concept-driveway-detailers-alt" loading="lazy" decoding="async"><div class="concept-cover-title" aria-hidden="true"><span data-i18n="concept-driveway-detailers-heading">DRIVE CLEAN.</span> <em data-i18n="concept-driveway-detailers-emphasis">FEEL THE DIFFERENCE.</em></div></div>
+      <div class="concept-info"><h3>The Driveway Detailers</h3><p data-i18n="concept-driveway-detailers">Fayetteville, North Carolina. Interactive package builder, instant starting-price calculation and before-and-after comparisons.</p><span class="concept-open"><span data-i18n="concept-open">Open interactive concept</span> <span aria-hidden="true">↗</span></span></div>
+    </a>
+    <a class="portfolio-concept" style="--accent:#79abff" href="https://ck-detailing-preview.netlify.app/" target="_blank" rel="noopener noreferrer">
+      <div class="concept-cover"><img src="assets/concepts/ck-detailing.webp" alt="Blue performance coupe in a detailing studio" width="1536" height="1024" data-i18n-attr="alt:concept-ck-detailing-alt" loading="lazy" decoding="async"><div class="concept-cover-title" aria-hidden="true"><span data-i18n="concept-ck-detailing-heading">Showroom Shine.</span> <em data-i18n="concept-ck-detailing-emphasis">Right at Your Driveway.</em></div></div>
+      <div class="concept-info"><h3>CK Detailing</h3><p data-i18n="concept-ck-detailing">Melbourne Beach, Florida. Service selection, ceramic coating options, before-and-after comparisons and maintenance plans.</p><span class="concept-open"><span data-i18n="concept-open">Open interactive concept</span> <span aria-hidden="true">↗</span></span></div>
+    </a>
+    <a class="portfolio-concept" style="--accent:#c5a361" href="https://asc-detailing-preview.netlify.app/" target="_blank" rel="noopener noreferrer">
+      <div class="concept-cover"><img src="assets/concepts/asc-detailing.webp" alt="Automotive hero visual from ASC Detailing website concept" width="1881" height="836" data-i18n-attr="alt:concept-asc-detailing-alt" loading="lazy" decoding="async"><div class="concept-cover-title" aria-hidden="true"><span data-i18n="concept-asc-detailing-heading">THE ASC</span> <em data-i18n="concept-asc-detailing-emphasis">STANDARD.</em></div></div>
+      <div class="concept-info"><h3>ASC Detailing</h3><p data-i18n="concept-asc-detailing">Hull and East Yorkshire, UK. Mobile detailing services, maintenance plans, before-and-after comparisons and booking enquiries.</p><span class="concept-open"><span data-i18n="concept-open">Open interactive concept</span> <span aria-hidden="true">↗</span></span></div>
+    </a>
+  </div>
 </section>
 <section class="design-directions shell" id="directions" aria-labelledby="directions-heading">
   <div class="directions-inner">
@@ -2181,6 +2229,24 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
 <script src="assets/showcase.js?v=home-20261214" defer></script>
 <script>
 window.I18N_HOME_RU = {
+  "concept-obsidian-detailing": "Независимый концепт сайта выездного детейлинга с выбором транспорта и услуг, расчётом примерной цены и предпросмотром заявки.",
+  "concept-obsidian-open": "Читать кейс",
+  "concept-driveway-detailers-alt": "Чёрный BMW M4 в синем студийном свете",
+  "concept-driveway-detailers-heading": "Чистая машина.",
+  "concept-driveway-detailers-emphasis": "Почувствуйте разницу.",
+  "concept-ck-detailing-alt": "Синее спортивное купе в студии детейлинга",
+  "concept-ck-detailing-heading": "Блеск как в шоуруме.",
+  "concept-ck-detailing-emphasis": "Прямо у вашего дома.",
+  "concept-asc-detailing-alt": "Автомобиль на обложке концепта ASC Detailing",
+  "concept-asc-detailing-heading": "Стандарт",
+  "concept-asc-detailing-emphasis": "ASC.",
+  "concepts-title": "Концепты сайтов для детейлинга",
+  "concepts-intro": "Авторские интерактивные концепты MATRASOV для детейлинг-студий. В них я исследую, как показывать услуги и упрощать запись.",
+  "concepts-jump": "Смотреть концепты сайтов для детейлинга",
+  "concept-open": "Открыть интерактивный концепт",
+  "concept-driveway-detailers": "Фейетвилл, Северная Каролина. Интерактивный выбор пакетов, расчёт стартовой стоимости и сравнения до/после.",
+  "concept-ck-detailing": "Мельбурн-Бич, Флорида. Выбор услуг, варианты керамического покрытия, сравнения до/после и регулярный уход.",
+  "concept-asc-detailing": "Халл и Восточный Йоркшир, Великобритания. Услуги мобильного детейлинга, регулярный уход, сравнения до/после и заявки на запись.",
   "editorial-services": "Возможности сайта",
   "feature-help": "Выберите проект, чтобы остановить автопоказ. Переключайте проекты клавишами со стрелками.",
   "editorial-ref": "Внешние дизайн-референсы и авторские превью MATRASOV.",

@@ -134,3 +134,9 @@ Actual checkout: /Users/vadimivancenko/Desktop/сайты/portfolio (chat cwd is
 ## Background and contact polish
 - Removed the contact rail's glass filter and pointer-light overlay. The shared canvas shows continuously behind the links, and WhatsApp retains its light button. Removed duplicate footer contacts from the homepage and four concepts.
 - The hero contact row stays on one line at 1280, 1440, 1536 and 1920 px, and stacks into a compact grid on phones. Increased the existing cool WebGL highlights across the hero and middle by about 30% and narrowed the closing glow.
+- Published 4fbb6cf through GitHub Pages run 49383966246. Verified public #work, EN/RU, contact order and transparency, WebGL animation and reduced motion in Chromium and WebKit at all seven specified widths. Verified thirteen project and marketing routes plus 23 navigation targets and 22 downloads. Visual evidence is in the matrasov-glow screenshot archive.
+
+## Detailing website concepts gallery · 2026-12-30
+- Based on live main 4fbb6cf and the matching index blob from the supplied gallery archive. Added a bilingual gallery at /#concepts after the three selected client projects and a link from /#work.
+- Cards link to The Driveway Detailers, CK Detailing, ASC Detailing and the anonymized Obsidian Detailing case. The latter uses the prepared local case and twelve-page demo. Keep the original branded source and assets private pending owner approval.
+- Verified Chrome and WebKit across desktop, tablet and phone in EN/RU. All four covers decode, the grid fits without horizontal overflow, existing client links and rotations pass, and the three external demo URLs return HTTP 200.
