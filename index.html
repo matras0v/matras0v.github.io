@@ -1747,6 +1747,39 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
 .concept-open{margin-top:auto;padding-top:5px;color:var(--paper);font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:10px;}
 .portfolio-concept:is(a):hover .concept-open{color:var(--accent);}
 @media(max-width:759px){.concept-gallery{grid-template-columns:minmax(0,1fr);}.portfolio-concepts .band-head h2{max-width:none;}.concept-cover-title{font-size:clamp(24px,6.1vw,42px);}.concept-info{gap:9px;}.portfolio-concept{border-radius:12px;}}
+
+.glass-project {
+  display:grid; grid-template-columns:minmax(0, .86fr) minmax(0, 1.14fr); align-items:stretch;
+  margin-top:clamp(28px,5vw,72px); border:1px solid var(--line); border-radius:16px;
+  background:#121214; overflow:hidden; scroll-margin-top:100px;
+}
+.glass-project-copy { padding:clamp(22px,3.8vw,60px); align-self:center; min-width:0; }
+.glass-project-type { font:500 11px/1.4 var(--f-mono); color:#ff8588; text-transform:uppercase; letter-spacing:.09em; }
+.glass-project h3 { margin:.28em 0; font:800 clamp(32px,3.8vw,62px)/.97 var(--f-display); letter-spacing:-.045em; overflow-wrap:anywhere; }
+.glass-project-description { color:var(--paper-2); font-size:clamp(14px,1.28vw,17px); line-height:1.55; }
+.glass-project-features {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 16px;
+  padding:15px 0; margin:17px 0; border-block:1px solid var(--line); list-style:none;
+  color:var(--paper); font-size:clamp(12px,1vw,14px); line-height:1.35;
+}
+.glass-project-features li { overflow-wrap:anywhere; }
+.glass-project-open { display:inline-flex; align-items:center; gap:9px; }
+.glass-project-visuals {
+  display:grid; align-items:center; position:relative; isolation:isolate; min-width:0;
+  padding:clamp(14px,3vw,42px); background:#100d0e;
+}
+.glass-project-visuals::before {
+  content:""; position:absolute; inset:0; z-index:-1;
+  background:linear-gradient(145deg,#140c0ee6,#160c0c6b),url("work/auto-glass/assets/hero.webp") 64% center / cover;
+}
+.glass-project-screens { position:relative; padding-right:13%; padding-bottom:6%; }
+.glass-project-screens img { display:block; height:auto; border:1px solid #ffffff36; background:#0b0b0c; }
+.glass-project-desktop { width:100%; border-radius:6px; box-shadow:0 12px 30px #000b; }
+.glass-project-phone { width:26%; position:absolute; right:0; bottom:0; border-radius:9px; box-shadow:0 9px 22px #000b; }
+@media(max-width:759px) {
+  .glass-project { grid-template-columns:minmax(0,1fr); border-radius:12px; }
+  .glass-project-visuals { grid-row:1; padding:24px 18px; }
+}
 </style>
 <link rel="stylesheet" href="assets/editorial.css?v=contact-glow">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -1926,6 +1959,28 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
       <div class="concept-info"><h3>ASC Detailing</h3><p data-i18n="concept-asc-detailing">Hull and East Yorkshire, UK. Mobile detailing services, maintenance plans, before-and-after comparisons and booking enquiries.</p><span class="concept-open"><span data-i18n="concept-open">Open interactive concept</span> <span aria-hidden="true">↗</span></span></div>
     </a>
   </div>
+  <article class="glass-project" id="auto-glass" aria-labelledby="auto-glass-title">
+    <div class="glass-project-copy">
+      <p class="glass-project-type" data-i18n="glass-type">Independent website concept</p>
+      <h3 id="auto-glass-title">Auto Glass Website Concept</h3>
+      <p class="glass-project-description" data-i18n="glass-description">A website for auto glass repair with a vehicle-based quote calculator, sample appointment slots and a windshield comparison. The booking demo runs entirely in the browser.</p>
+      <ul class="glass-project-features">
+        <li data-i18n="glass-design">Custom Web Design</li>
+        <li data-i18n="glass-quote">Interactive Quote Calculator</li>
+        <li data-i18n="glass-booking">Online Booking</li>
+        <li data-i18n="glass-comparison">Before &amp; After Slider</li>
+        <li data-i18n="glass-mobile">Mobile Optimization</li>
+        <li data-i18n="glass-branding">Custom Branding</li>
+      </ul>
+      <a class="btn btn-shimmer glass-project-open" href="work/auto-glass/"><span data-i18n="glass-open">Open Interactive Website</span> <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="glass-project-visuals">
+      <div class="glass-project-screens">
+        <img class="glass-project-desktop" src="assets/concepts/auto-glass-desktop.webp" width="1728" height="1140" alt="Desktop version of the Auto Glass website" data-i18n-attr="alt:glass-desktop-alt" loading="lazy" decoding="async">
+        <img class="glass-project-phone" src="assets/concepts/auto-glass-mobile.webp" width="585" height="1266" alt="Mobile version of the Auto Glass website" data-i18n-attr="alt:glass-mobile-alt" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </article>
 </section>
 <section class="design-directions shell" id="directions" aria-labelledby="directions-heading">
   <div class="directions-inner">
@@ -2229,6 +2284,17 @@ footer{border-top:1px solid var(--line);padding-block:var(--s4);background:rgba(
 <script src="assets/showcase.js?v=home-20261214" defer></script>
 <script>
 window.I18N_HOME_RU = {
+  "glass-type": "Авторский концепт сайта",
+  "glass-description": "Сайт для ремонта и замены автостёкол с расчётом стоимости по модели автомобиля, примером онлайн-записи и сравнением лобового стекла до и после замены. Демо записи работает в браузере.",
+  "glass-design": "Индивидуальный веб-дизайн",
+  "glass-quote": "Интерактивный калькулятор стоимости",
+  "glass-booking": "Онлайн-запись",
+  "glass-comparison": "Слайдер «до и после»",
+  "glass-mobile": "Адаптация для телефона",
+  "glass-branding": "Фирменный стиль",
+  "glass-open": "Открыть интерактивный сайт",
+  "glass-desktop-alt": "Десктопная версия сайта Auto Glass",
+  "glass-mobile-alt": "Мобильная версия сайта Auto Glass",
   "concept-obsidian-detailing": "Независимый концепт сайта выездного детейлинга с выбором транспорта и услуг, расчётом примерной цены и предпросмотром заявки.",
   "concept-obsidian-open": "Читать кейс",
   "concept-driveway-detailers-alt": "Чёрный BMW M4 в синем студийном свете",

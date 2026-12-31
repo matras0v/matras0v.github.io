@@ -140,3 +140,8 @@ Actual checkout: /Users/vadimivancenko/Desktop/сайты/portfolio (chat cwd is
 - Based on live main 4fbb6cf and the matching index blob from the supplied gallery archive. Added a bilingual gallery at /#concepts after the three selected client projects and a link from /#work.
 - Cards link to The Driveway Detailers, CK Detailing, ASC Detailing and the anonymized Obsidian Detailing case. The latter uses the prepared local case and twelve-page demo. Keep the original branded source and assets private pending owner approval.
 - Verified Chrome and WebKit across desktop, tablet and phone in EN/RU. All four covers decode, the grid fits without horizontal overflow, existing client links and rotations pass, and the three external demo URLs return HTTP 200.
+
+## Auto Glass Website Concept · 2026-12-31
+- Added a bilingual card at /#auto-glass below the existing detailing gallery. Original photography from the supplied archive and WebP captures of the actual desktop and phone interface support the presentation.
+- The standalone demo is at /work/auto-glass/. Uses the original archive's service navigation, before/after slider, sample quote and booking flow. The branding identifies a portfolio concept and sample appointments do not create reservations. The link back to the portfolio preserves EN/RU.
+- Verified the card in Chromium and WebKit at desktop, tablet and phone widths in both languages. Verified the estimate, appointment preview, before/after slider and mobile navigation in the standalone demo.

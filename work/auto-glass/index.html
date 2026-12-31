@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore auto glass repair, windshield replacement, mobile service and ADAS calibration. Try the interactive quote and booking demo.">
+<meta name="robots" content="noindex">
+<title>Auto Glass Repair &amp; Replacement</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script>Object.entries(site.colors).forEach(([k,v])=>document.documentElement.style.setProperty('--'+k,v))</script>
+<script defer src="app.js"></script>
+</head>
+<body id="top">
+<header><div class="wrap row">
+<a class="brand" href="#top"></a>
+<nav id="links"><a href="#services">Services</a><a href="#work">Our Work</a><a href="#insurance">Insurance</a><a href="#area">Service Area</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+<div class="row"><a href="#contact" class="phone"><i data-icon="phone"></i><span data-info="phone"></span></a>
+<button class="primary" data-book>Book Now <i data-icon="up"></i></button>
+<button id="menu" aria-label="Toggle menu" aria-controls="links" aria-expanded="false"><i data-icon="menu"></i></button></div>
+</div></header>
+<main>
+<section class="hero">
+<div class="scene">
+<picture><source media="(max-width:760px)" srcset="assets/mobile.webp"><img src="assets/hero.webp" alt="Graphite sports coupe under studio lights" fetchpriority="high"></picture>
+<button class="spot" aria-label="Explore windshield replacement">+<span>Windshield</span></button>
+</div>
+<div class="wrap">
+<div class="intro">
+<div class="eyebrow">Auto glass repair &amp; replacement</div>
+<h1>Clear vision.<br><em>Safer drives.</em></h1>
+<p>From a small chip to a full windshield replacement, get expert auto glass care at our shop or at your door.</p>
+<div class="actions"><button class="primary" data-quote>Get a Free Quote <i data-icon="arrow"></i></button><button class="outline" data-book><i data-icon="calendar"></i> Book Service</button></div>
+</div>
+<div class="row controls">
+<a href="#services"><i data-icon="down"></i> Explore services</a>
+<div class="row"><b id="slideNum">01</b><div class="track"></div>03
+<button class="circle prev" aria-label="Previous slide"><i data-icon="arrow"></i></button><button class="circle next" aria-label="Next slide"><i data-icon="arrow"></i></button></div>
+</div></div></section>
+<div id="services"><div class="wrap" id="rail"></div></div>
+<section class="wrap block split" id="detail"><div id="servicePhoto"></div>
+<div aria-live="polite"><div class="eyebrow" id="serviceNumber"></div><h2 id="serviceTitle"></h2><p id="description"></p><button class="primary" id="serviceQuote">Get a Free Quote <i data-icon="arrow"></i></button></div></section>
+<section class="block wrap" id="work">
+<div class="eyebrow">Windshield replacement</div>
+<h2>Before &amp; after.</h2>
+<div class="compare"><img loading="lazy" src="assets/compare1.webp" alt="Clear replacement windshield"><img loading="lazy" src="assets/compare0.webp" alt="Cracked windshield"><span>Before</span><span>After</span><div class="divider"><b>‹ ›</b></div><input type="range" min="0" max="100" value="52" aria-label="Compare cracked and new windshield"></div>
+<p class="small">Drag to compare the simulated replacement.</p>
+</section>
+<section class="wrap block"><div class="eyebrow">Concept photography</div><h2>Project gallery.</h2><div id="gallery"></div></section>
+<section class="block wrap split" id="insurance">
+<div><div class="eyebrow">Insurance</div><h2>Planning a claim?</h2><p>These questions can help you compare your options before you book.</p><button data-quote class="outline">Estimate a cash price <i data-icon="arrow"></i></button></div>
+<div class="steps"><article><h3>Check your coverage</h3>Ask your insurer which glass services your policy covers and whether you need approval first.</article><article><h3>Compare your deductible</h3>Ask if repair and replacement have different deductibles. Compare those amounts with a written quote.</article><article><h3>Confirm the paperwork</h3>Find out which photos, invoices or calibration records your insurer needs. Keep those details off this demo site.</article></div>
+</section>
+<section id="area"><div class="wrap block"><div class="eyebrow">Mobile service area</div><h2 data-info="area"></h2><p>Choose your driveway or workplace for a mobile visit. Some jobs require shop equipment.</p><button class="primary" id="visit">Book Mobile Service <i data-icon="up"></i></button></div></section>
+<section class="wrap block split" id="faq"><div><div class="eyebrow">FAQ</div><h2>Common questions.</h2></div>
+<div>
+<details><summary>Can my windshield be repaired?</summary><p>Size, depth and location all matter. Select your damage in the quote demo to explore an example service. A technician would need to inspect the glass to confirm.</p></details>
+<details><summary>What affects my quote?</summary><p>The glass type, vehicle trim, heated elements and camera systems can affect a real quote. This demo uses sample prices by service and location.</p></details>
+<details><summary>What is ADAS calibration?</summary><p>ADAS stands for advanced driver assistance systems. Calibration aligns the camera with the vehicle according to the manufacturer’s specifications.</p></details>
+<details><summary>Can I arrange service at work?</summary><p>Choose mobile service when booking. A real appointment would require permission to use the parking space, enough room around the car and suitable weather.</p></details>
+<details><summary>Does the demo reserve a time?</summary><p>No. The available dates and times are examples. No appointment is created and no personal information is requested.</p></details>
+</div></section>
+<section id="contact"><div class="wrap block split"><div><div class="eyebrow">Contact</div><h2>Ready to book?</h2><div class="actions"><button class="primary" data-book>Book Now <i data-icon="up"></i></button><button class="outline" data-quote>Get a Free Quote</button></div></div><div id="contacts"></div></div></section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"></a><span>Auto glass website design concept · Demo only</span><a class="portfolio-return" href="../../#auto-glass">MATRASOV portfolio</a><button id="privacy">Privacy policy</button><button id="cookies">Cookie preferences</button></footer>
+<dialog aria-labelledby="modalTitle"><button class="circle close" aria-label="Close">×</button><div id="content"></div></dialog>
+</body></html>
